@@ -43,7 +43,7 @@
   .logo small{display:block;font-family:"Be Vietnam Pro";font-size:.62rem;letter-spacing:.24em;color:var(--muted);font-weight:500;text-transform:uppercase;margin-top:-2px}
   .nav ul{display:flex;gap:28px;list-style:none;font-size:.92rem;font-weight:500}
   .nav ul a:hover{color:var(--rose-deep)}
-  .nav .btn{padding:.65em 1.2em}
+  .nav .btn{padding:.65em 1.2em;white-space:nowrap}
   @media(max-width:860px){.nav ul{display:none}}
 
   /* hero */
@@ -97,6 +97,30 @@
   .chip[aria-pressed="true"]{border-color:var(--maroon);background:var(--maroon);color:#fff}
   .dot{width:14px;height:14px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.1)}
   .note{font-size:.8rem;color:var(--muted);margin-top:16px}
+  [hidden]{display:none !important}
+  .ai-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr) !important;align-items:start}
+  @media(max-width:900px){.ai-grid{grid-template-columns:minmax(0,1fr) !important}}
+  .studio{min-width:0}
+  @media(max-width:560px){.studio{padding:16px}}
+  .stage{position:relative;border-radius:18px;overflow:hidden;background:#2a1e1e;touch-action:none;cursor:grab}
+  .stage:active{cursor:grabbing}
+  .stage canvas{display:block;width:100%;height:auto}
+  .stage-tag,.drag-hint{position:absolute;font-size:.75rem;background:rgba(0,0,0,.55);color:#fff;padding:.3em .8em;border-radius:999px;pointer-events:none}
+  .stage-tag{left:12px;top:12px}
+  .drag-hint{right:12px;bottom:12px;transition:opacity .4s}
+  .stage-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .stage-actions .chip{user-select:none;-webkit-user-select:none}
+  .upload{cursor:pointer}
+  .adjust{margin-top:18px;border:1px solid var(--line);border-radius:14px;padding:12px 16px;background:var(--cream)}
+  .adjust summary{cursor:pointer;font-weight:600;font-size:.92rem}
+  .sliders{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;margin-top:14px}
+  .sliders label{font-size:.8rem;color:var(--ink-soft);display:grid;gap:4px}
+  .sliders input{width:100%;accent-color:var(--maroon)}
+  .pick{margin-top:20px;padding-top:18px;border-top:1px dashed var(--line)}
+  .pick p:first-child{font-size:.95rem;margin-bottom:12px}
+  .pick b{color:var(--maroon)}
+  .chip:focus-visible,.btn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+  @media(max-width:560px){.sliders{grid-template-columns:1fr}}
   .steps{counter-reset:s;list-style:none;margin-top:28px}
   .steps li{counter-increment:s;padding:14px 0 14px 56px;position:relative;border-bottom:1px dashed var(--line)}
   .steps li::before{content:counter(s,decimal-leading-zero);position:absolute;left:0;top:12px;font-family:"Playfair Display",serif;font-size:1.5rem;color:var(--rose-deep)}
@@ -129,6 +153,18 @@
   @media(max-width:900px){.gallery{grid-template-columns:1fr 1fr}.work.wide{grid-column:span 2}}
   @media(max-width:560px){.gallery{grid-template-columns:1fr}.work.wide{grid-column:auto}}
 
+  .pricing{background:var(--sand)}
+  .price-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px;margin-top:36px}
+  .price-group{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px 28px}
+  .price-group h3{font-size:1.3rem;color:var(--maroon);margin-bottom:10px}
+  .price-row{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:14px 0;border-bottom:1px dashed var(--line)}
+  .price-row:last-child{border-bottom:0}
+  .price-row b{display:block;font-weight:600}
+  .price-row small{display:block;color:var(--muted);font-size:.84rem;margin-top:2px}
+  .price-row .amt{font-family:"Playfair Display",serif;font-size:1.2rem;color:var(--maroon);white-space:nowrap}
+  .price-row .amt.ask{font-family:inherit;font-size:.88rem;color:var(--muted);font-style:italic}
+  .tag-new{display:inline-block;font-size:.66rem;font-weight:700;background:var(--gold);color:#fff;border-radius:999px;padding:.15em .6em;margin-left:6px;vertical-align:middle}
+  @media(max-width:760px){.price-grid{grid-template-columns:1fr}}
   /* academy */
   .academy{background:var(--maroon);color:#f4ebe5}
   .academy h2{color:#fff}
@@ -177,6 +213,7 @@
     <ul>
       <li><a href="#ky-thuat">Kỹ thuật</a></li>
       <li><a href="#ai">Thiết kế AI</a></li>
+      <li><a href="#bang-gia">Bảng giá</a></li>
       <li><a href="#master">Về Master Hạnh</a></li>
       <li><a href="#dao-tao">Đào tạo</a></li>
       <li><a href="#hoi-dap">Hỏi đáp</a></li>
@@ -271,41 +308,33 @@
 <section id="ai" class="ai">
   <div class="wrap ai-grid">
     <div class="studio">
-      <svg class="face" viewBox="0 0 200 120" role="img" aria-label="Minh họa dáng chân mày">
-        <defs>
-          <g id="eyes">
-            <path d="M48 78 Q70 64 92 78 Q70 88 48 78Z" fill="#fff" stroke="#c9b3a8" stroke-width="1.2"/>
-            <circle cx="70" cy="77" r="6" fill="#4a3a33"/>
-            <path d="M108 78 Q130 64 152 78 Q130 88 108 78Z" fill="#fff" stroke="#c9b3a8" stroke-width="1.2"/>
-            <circle cx="130" cy="77" r="6" fill="#4a3a33"/>
-          </g>
-          <g id="browBefore">
-            <rect width="200" height="120" rx="12" fill="#f6e4d8"/>
-            <use href="#eyes"/>
-            <path d="M46 56 Q70 50 94 56" stroke="#8a6d5f" stroke-width="3" fill="none" stroke-linecap="round" opacity=".45" stroke-dasharray="2 4"/>
-            <path d="M106 56 Q130 50 154 56" stroke="#8a6d5f" stroke-width="3" fill="none" stroke-linecap="round" opacity=".45" stroke-dasharray="2 4"/>
-          </g>
-          <g id="browAfter">
-            <rect width="200" height="120" rx="12" fill="#f6e4d8"/>
-            <use href="#eyes"/>
-            <path d="M44 58 Q66 44 96 52 L95 56 Q66 50 45 61Z" fill="#5b4033"/>
-            <path d="M156 58 Q134 44 104 52 L105 56 Q134 50 155 61Z" fill="#5b4033"/>
-          </g>
-        </defs>
-        <rect width="200" height="120" rx="12" fill="#f6e4d8"/>
-        <use href="#eyes"/>
-        <g id="brows"></g>
-      </svg>
+      <div class="stage" id="stage">
+        <canvas id="cv" width="960" height="720" aria-label="Mô phỏng dáng chân mày trên ảnh gương mặt"></canvas>
+        <span class="stage-tag" id="stageTag">Ảnh mẫu · khách hàng thật</span>
+        <span class="drag-hint" id="dragHint">Kéo trên ảnh để di chuyển chân mày</span>
+      </div>
+      <div class="stage-actions">
+        <button type="button" class="chip" id="holdBtn">👁 Giữ để xem mày gốc</button>
+        <label class="chip upload">📷 Thử trên ảnh của bạn<input type="file" id="file" accept="image/*" hidden></label>
+        <button type="button" class="chip" id="sampleBtn" hidden>↺ Dùng ảnh mẫu</button>
+      </div>
+      <p class="note" id="privacyNote" hidden>Ảnh của bạn chỉ hiển thị trên máy bạn, không được gửi đi đâu. Chụp chính diện, đủ sáng, không trang điểm vùng mày cho kết quả rõ nhất.</p>
 
-      <div class="ctrl">
-        <label>Dáng chân mày</label>
-        <div class="chips" id="shapes"></div>
+      <div class="ctrl"><label>Kỹ thuật</label><div class="chips" id="styles"></div></div>
+      <div class="ctrl"><label>Dáng chân mày</label><div class="chips" id="shapes"></div></div>
+      <div class="ctrl"><label>Màu sắc</label><div class="chips" id="colors"></div></div>
+
+      <details class="adjust" id="adjust">
+        <summary>Căn chỉnh cho vừa gương mặt</summary>
+        <div class="sliders" id="sliders"></div>
+      </details>
+
+      <div class="pick">
+        <p id="pickText"></p>
+        <button type="button" class="btn btn-primary" id="sendPick">Gửi dáng này cho Master qua Zalo</button>
+        <p class="note" id="copyNote" aria-live="polite"></p>
       </div>
-      <div class="ctrl">
-        <label>Màu sắc</label>
-        <div class="chips" id="colors"></div>
-      </div>
-      <p class="note">Đây chỉ là minh họa đơn giản. Khi đến tiệm, AI dựng hình trên ảnh gương mặt thật của bạn, thể hiện tả thực từng sợi chân mày.</p>
+      <p class="note">Đây là mô phỏng tham khảo để bạn hình dung dáng và màu. Bản thiết kế bằng AI tại tiệm được dựng trên số đo gương mặt thật nên chính xác hơn.</p>
     </div>
     <div>
       <span class="eyebrow">Trải nghiệm thiết kế AI</span>
@@ -370,6 +399,18 @@
         <figcaption><b>Phun môi khử thâm</b><small>Kết quả sau bong: môi hồng hào, mịn màng.</small></figcaption>
       </figure>
     </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="bang-gia" class="pricing">
+  <div class="wrap">
+    <span class="eyebrow">Bảng giá</span>
+    <h2>Bảng giá dịch vụ</h2>
+    <p class="lead">Mọi dịch vụ đều bắt đầu bằng buổi tư vấn và thiết kế dáng cùng Master Hạnh.</p>
+    <div class="price-grid" id="priceGrid"></div>
+    <p class="note" id="priceNote"></p>
+    <a class="btn btn-primary js-zalo" href="#" style="margin-top:22px">Nhắn Zalo nhận báo giá chi tiết</a>
   </div>
 </section>
 
@@ -471,52 +512,170 @@ const addr = document.getElementById("address");
 addr.innerHTML = CONFIG.address + ' · <a style="text-decoration:underline" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent("293 Điện Biên Phủ, Trường An, Huế") + '">Chỉ đường Google Maps</a>';
 document.getElementById("yr").textContent = new Date().getFullYear();
 
-/* Minh họa dáng & màu chân mày */
-const SHAPES = {
-  "Ngang Hàn Quốc": ["M44 57 Q70 50 96 53 L95 57 Q70 54 45 61Z", "M156 57 Q130 50 104 53 L105 57 Q130 54 155 61Z"],
-  "Cong nhẹ tự nhiên": ["M44 59 Q64 44 96 52 L95 56 Q64 49 45 62Z", "M156 59 Q136 44 104 52 L105 56 Q136 49 155 62Z"],
-  "Lượn sắc sảo": ["M44 61 Q58 52 76 45 Q88 44 97 53 L95 56 Q86 49 76 50 Q58 56 45 64Z", "M156 61 Q142 52 124 45 Q112 44 103 53 L105 56 Q114 49 124 50 Q142 56 155 64Z"]
-};
-const COLORS = { "Nâu tây": "#7a5236", "Nâu socola": "#5b3a2a", "Xám khói": "#5e5853", "Nâu đen": "#3b2c25" };
-let shape = "Cong nhẹ tự nhiên", color = "Nâu socola";
+/* ===== BẢNG GIÁ: chị Hạnh điền giá vào "gia" (ví dụ "1.500.000đ"); để null sẽ hiện "Liên hệ" ===== */
+const PRICES = [
+  { nhom:"Chân mày", dv:[
+    { ten:"Thiết kế chân mày bằng AI", mota:"Xem trước dáng & màu trên gương mặt bạn", gia:null, moi:true },
+    { ten:"Đi sợi Hairstroke siêu mảnh 0.16", mota:"Sợi mảnh tự nhiên, hạn chế nở sợi sau bong", gia:null },
+    { ten:"Phun chân mày shading", mota:"Hiệu ứng phấn mềm, hợp cả da dầu", gia:null }
+  ]},
+  { nhom:"Môi", dv:[
+    { ten:"Phun môi Silklips", mota:"Siêu mịn, hầu như không sưng, không đau", gia:null },
+    { ten:"Phun môi khử thâm", mota:"Số buổi tùy mức độ thâm, tư vấn trực tiếp", gia:null }
+  ]}
+];
+const PRICE_NOTE = "Giá đang được cập nhật. Nhắn Zalo 0903.804.758 để nhận báo giá và ưu đãi hiện tại.";
+document.getElementById("priceGrid").innerHTML = PRICES.map(g=>`<div class="price-group"><h3>${g.nhom}</h3>`+
+  g.dv.map(d=>`<div class="price-row"><div><b>${d.ten}${d.moi?'<span class="tag-new">MỚI</span>':''}</b><small>${d.mota}</small></div>`+
+  `<span class="amt${d.gia?'':' ask'}">${d.gia||'Liên hệ'}</span></div>`).join("")+`</div>`).join("");
+document.getElementById("priceNote").textContent = PRICE_NOTE;
 
-function hairs(d, col){
-  // vẽ khối mày + các sợi mảnh để gợi cảm giác Hairstroke
-  let g = `<path d="${d}" fill="${col}" opacity=".55"/>`;
-  return g;
+/* ===== Mô phỏng dáng chân mày trên ảnh ===== */
+{
+const cv = document.getElementById("cv"), ctx = cv.getContext("2d");
+const STYLES = { "Hairstroke 0.16":"hair", "Phun shading":"shade", "Kết hợp sợi + shading":"combo" };
+// a: vị trí đỉnh (0-1), r: độ nhô đỉnh, drop: đuôi hạ so với đỉnh, k: độ cong đuôi, th: độ dày
+const SHAPES = {
+  "Ngang Hàn Quốc":   { a:.72, r:.025, drop:.05, k:2.2, th:.17 },
+  "Cong nhẹ tự nhiên":{ a:.66, r:.075, drop:.11, k:1.6, th:.15 },
+  "Lượn sắc sảo":     { a:.68, r:.13,  drop:.16, k:1.15, th:.14 },
+  "Vòng cung mềm":    { a:.52, r:.10,  drop:.13, k:1.9, th:.14 }
+};
+const COLORS = { "Nâu tây":"#7a5236", "Nâu socola":"#553627", "Xám khói":"#57514d", "Nâu đen":"#33261f" };
+const SAMPLE = { src:"assets/hairstroke-truoc.jpg", cx:444, cy:419, gap:57, len:176, roll:-3.2, zoom:1.45, thick:1, dark:.85 };
+const st = { style:"Hairstroke 0.16", shape:"Cong nhẹ tự nhiên", color:"Nâu socola", showBrow:true, ...SAMPLE };
+const img = new Image();
+
+function rng(seed){ return ()=>{ seed|=0; seed=seed+0x6D2B79F5|0; let t=Math.imul(seed^seed>>>15,1|seed); t=t+Math.imul(t^t>>>7,61|t)^t; return ((t^t>>>14)>>>0)/4294967296; }; }
+function hexA(hex,a){ const n=parseInt(hex.slice(1),16); return `rgba(${n>>16},${n>>8&255},${n&255},${a})`; }
+
+function view(){
+  const W=img.naturalWidth, H=img.naturalHeight;
+  let vw=W/st.zoom, vh=vw*cv.height/cv.width;
+  if(vh>H){ vh=H; vw=vh*cv.width/cv.height; }
+  const x=Math.min(Math.max(st.cx-vw/2,0),Math.max(W-vw,0)), y=Math.min(Math.max(st.cy+st.len*.12-vh/2,0),Math.max(H-vh,0));
+  return { x, y, s:cv.width/vw };
 }
-function strokes(left, col){
-  let s = "";
-  for(let i=0;i<14;i++){
-    const t=i/13, x = left ? 46+t*48 : 154-t*48;
-    const base = SHAPES[shape][0];
-    const y = shape==="Ngang Hàn Quốc" ? 57-3*Math.sin(t*Math.PI*0.9)
-            : shape==="Cong nhẹ tự nhiên" ? 59-11*Math.sin(t*Math.PI*0.85)
-            : 61-15*Math.sin(Math.min(t*1.4,1)*Math.PI/2)+ (t>0.7?(t-0.7)*28:0);
-    const dx = left ? 3.5 : -3.5;
-    s += `<line x1="${x}" y1="${y+3}" x2="${x+dx}" y2="${y-2}" stroke="${col}" stroke-width=".7" stroke-linecap="round"/>`;
+function brow(side, v, R){
+  const sh=SHAPES[st.shape], L=st.len*v.s, T=L*sh.th*st.thick, rad=st.roll*Math.PI/180;
+  const hx=(st.cx-v.x+side*st.gap*Math.cos(rad))*v.s, hy=(st.cy-v.y+side*st.gap*Math.sin(rad))*v.s;
+  const cy=x=> x<=sh.a ? -sh.r*(1-Math.pow(1-x/sh.a,2)) : -sh.r+(sh.r+sh.drop)*Math.pow((x-sh.a)/(1-sh.a),sh.k);
+  const w=x=> x<.08 ? .75+3*x : x<=sh.a ? 1 : 1-.82*Math.pow((x-sh.a)/(1-sh.a),1.1);
+  const P=(x,y)=>{ const lx=side*x*L, ly=y*L; return [hx+lx*Math.cos(rad)-ly*Math.sin(rad), hy+lx*Math.sin(rad)+ly*Math.cos(rad)]; };
+  const at=(x,v2)=>{ const yy=cy(x)+(T/L)*w(x)*v2; return P(x,yy); };
+  const col=COLORS[st.color], mode=STYLES[st.style];
+  ctx.save(); ctx.globalCompositeOperation="multiply";
+  if(mode!=="hair"){
+    ctx.beginPath();
+    for(let i=0;i<=40;i++){ const [x,y]=at(i/40,-.5); i?ctx.lineTo(x,y):ctx.moveTo(x,y); }
+    for(let i=40;i>=0;i--){ const [x,y]=at(i/40,.5); ctx.lineTo(x,y); }
+    ctx.closePath();
+    const [gx0,gy0]=P(0,0), [gx1,gy1]=P(1,0), g=ctx.createLinearGradient(gx0,gy0,gx1,gy1);
+    const head = mode==="combo" ? 0 : .12;
+    g.addColorStop(0,hexA(col,head*st.dark)); g.addColorStop(.3,hexA(col,.45*st.dark)); g.addColorStop(.65,hexA(col,.7*st.dark)); g.addColorStop(1,hexA(col,.6*st.dark));
+    ctx.filter=`blur(${Math.max(1,L/90)}px)`; ctx.fillStyle=g; ctx.fill(); ctx.filter="none";
+    const r2=rng(7+side); ctx.fillStyle=hexA(col,.35*st.dark);
+    for(let i=0;i<L*3;i++){ const x=.1+r2()*.9, [px,py]=at(x,r2()-.5); ctx.fillRect(px,py,L/260+.4,L/260+.4); }
   }
-  return s;
+  if(mode!=="shade"){
+    const n = mode==="combo" ? 90 : 260, maxX = mode==="combo" ? .42 : 1;
+    ctx.lineCap="round";
+    for(let i=0;i<n;i++){
+      const x=Math.pow(R(),.92)*maxX, v2=R()-.5, head=Math.max(0,1-x/.2);
+      const dx=.01, tang=Math.atan2(cy(Math.min(x+dx,1))-cy(Math.max(x-dx,0)),2*dx);
+      const body=tang-(v2>0? .55 : .12)-R()*.12;
+      const ang=head*(-1.1+R()*.22)+(1-head)*body;
+      const len=((T/L)*w(x)*(.7+R()*.4)+.01)*(.55+.45*(v2+.5))*(1-.35*head);
+      const [x0,y0]=at(x,v2*.92), lx=Math.cos(ang)*len, ly=Math.sin(ang)*len;
+      const [x1,y1]=P(x+lx,cy(x)+(T/L)*w(x)*v2*.92+ly), [qx,qy]=P(x+lx*.5+.004,cy(x)+(T/L)*w(x)*v2*.92+ly*.5);
+      ctx.strokeStyle=hexA(col,(.5+R()*.4)*st.dark*(x>.85?.75:1));
+      ctx.lineWidth=Math.max(.6,L/240)*(1-.3*R());
+      ctx.beginPath(); ctx.moveTo(x0,y0); ctx.quadraticCurveTo(qx,qy,x1,y1); ctx.stroke();
+    }
+  }
+  ctx.restore();
 }
-function render(){
-  const col = COLORS[color], [l,r] = SHAPES[shape];
-  document.getElementById("brows").innerHTML = hairs(l,col)+hairs(r,col)+strokes(true,col)+strokes(false,col);
-  document.querySelectorAll("#shapes .chip").forEach(c=>c.setAttribute("aria-pressed", c.dataset.v===shape));
-  document.querySelectorAll("#colors .chip").forEach(c=>c.setAttribute("aria-pressed", c.dataset.v===color));
+function draw(){
+  if(!img.complete || !img.naturalWidth) return;
+  const v=view();
+  ctx.clearRect(0,0,cv.width,cv.height);
+  ctx.drawImage(img,v.x,v.y,cv.width/v.s,cv.height/v.s,0,0,cv.width,cv.height);
+  if(st.showBrow){ const R=rng(42); brow(-1,v,R); brow(1,v,R); }
+  document.getElementById("pickText").innerHTML=`Bạn đang chọn: <b>${st.style}</b> · dáng <b>${st.shape}</b> · màu <b>${st.color}</b>`;
+  document.querySelectorAll(".studio .chips .chip").forEach(c=>c.setAttribute("aria-pressed", st[c.dataset.k]===c.dataset.v));
 }
-function chips(id, items, onPick, withDot){
-  const box = document.getElementById(id);
+function chips(id,key,items,dot){
+  const box=document.getElementById(id);
   Object.keys(items).forEach(k=>{
-    const b = document.createElement("button");
-    b.className="chip"; b.dataset.v=k; b.type="button";
-    b.innerHTML = (withDot?`<span class="dot" style="background:${items[k]}"></span>`:"")+k;
-    b.onclick=()=>{onPick(k);render();};
-    box.appendChild(b);
+    const b=document.createElement("button"); b.type="button"; b.className="chip"; b.dataset.k=key; b.dataset.v=k;
+    b.innerHTML=(dot?`<span class="dot" style="background:${items[k]}"></span>`:"")+k;
+    b.onclick=()=>{ st[key]=k; draw(); }; box.appendChild(b);
   });
 }
-chips("shapes", SHAPES, v=>shape=v, false);
-chips("colors", COLORS, v=>color=v, true);
-render();
+chips("styles","style",STYLES); chips("shapes","shape",SHAPES); chips("colors","color",COLORS,true);
+
+const SL=[["len","Độ dài mày",80,400,1],["thick","Độ dày",.6,1.6,.05],["gap","Khoảng cách 2 đầu mày",20,200,1],["roll","Nghiêng",-15,15,.2],["dark","Độ đậm màu",.4,1.2,.05],["zoom","Phóng to ảnh",1,4,.05]];
+const sbox=document.getElementById("sliders");
+SL.forEach(([k,lab,mn,mx,stp])=>{
+  const l=document.createElement("label"); l.innerHTML=`${lab}<input type="range" min="${mn}" max="${mx}" step="${stp}" data-k="${k}">`;
+  const i=l.querySelector("input"); i.oninput=()=>{ st[k]=+i.value; draw(); }; sbox.appendChild(l);
+});
+function syncSliders(){
+  const f=Math.max(img.naturalWidth/900,.4);
+  sbox.querySelectorAll("input").forEach(i=>{
+    const d=SL.find(s=>s[0]===i.dataset.k);
+    if(d[0]==="len"||d[0]==="gap"){ i.min=d[2]*f; i.max=d[3]*f; i.step=f; }
+    i.value=st[i.dataset.k];
+  });
+}
+
+/* Kéo để di chuyển */
+let drag=null;
+const stage=document.getElementById("stage");
+stage.addEventListener("pointerdown",e=>{ drag={x:e.clientX,y:e.clientY}; stage.setPointerCapture(e.pointerId); document.getElementById("dragHint").style.opacity=0; });
+stage.addEventListener("pointermove",e=>{
+  if(!drag) return; const v=view(), k=cv.width/cv.getBoundingClientRect().width/v.s;
+  st.cx+=(e.clientX-drag.x)*k; st.cy+=(e.clientY-drag.y)*k; drag={x:e.clientX,y:e.clientY}; draw();
+});
+["pointerup","pointercancel"].forEach(t=>stage.addEventListener(t,()=>drag=null));
+
+/* Giữ để xem mày gốc */
+const hold=document.getElementById("holdBtn");
+const off=()=>{ st.showBrow=false; draw(); }, on=()=>{ st.showBrow=true; draw(); };
+hold.addEventListener("pointerdown",off); ["pointerup","pointerleave","pointercancel"].forEach(t=>hold.addEventListener(t,on));
+hold.addEventListener("keydown",e=>{ if(e.key===" "||e.key==="Enter"){ e.preventDefault(); off(); } });
+hold.addEventListener("keyup",on);
+
+function load(src,preset){
+  img.onload=()=>{ Object.assign(st,preset); syncSliders(); draw(); }; img.src=src;
+}
+document.getElementById("file").addEventListener("change",e=>{
+  const f=e.target.files[0]; if(!f) return;
+  const url=URL.createObjectURL(f), probe=new Image();
+  probe.onload=()=>{
+    const W=probe.naturalWidth, H=probe.naturalHeight;
+    load(url,{ cx:W/2, cy:H*.4, gap:W*.065, len:W*.2, roll:0, zoom:1.6, thick:1, dark:.85 });
+    document.getElementById("stageTag").textContent="Ảnh của bạn";
+    document.getElementById("sampleBtn").hidden=false; document.getElementById("privacyNote").hidden=false;
+    document.getElementById("adjust").open=true; document.getElementById("dragHint").style.opacity=1;
+  };
+  probe.src=url;
+});
+document.getElementById("sampleBtn").onclick=()=>{
+  load(SAMPLE.src,SAMPLE); document.getElementById("stageTag").textContent="Ảnh mẫu · khách hàng thật";
+  document.getElementById("sampleBtn").hidden=true; document.getElementById("privacyNote").hidden=true; document.getElementById("file").value="";
+};
+
+/* Gửi lựa chọn qua Zalo */
+document.getElementById("sendPick").onclick=async()=>{
+  const msg=`Chào Hanh Nguyen Brows, em muốn tư vấn chân mày: kỹ thuật ${st.style}, dáng ${st.shape}, màu ${st.color}.`;
+  const note=document.getElementById("copyNote");
+  try{ await navigator.clipboard.writeText(msg); note.textContent="Đã sao chép lời nhắn. Dán vào Zalo và gửi kèm ảnh chính diện của bạn nhé."; }
+  catch(_){ note.textContent="Nhắn Zalo 0903.804.758 nội dung: "+msg; }
+  window.open("https://zalo.me/"+CONFIG.zaloPhone,"_blank","noopener");
+};
+load(SAMPLE.src,SAMPLE);
+}
 </script>
 </body>
 </html>
