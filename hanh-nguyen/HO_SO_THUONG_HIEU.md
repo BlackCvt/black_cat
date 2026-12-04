@@ -29,13 +29,19 @@
 - Khách liên hệ chủ yếu qua **Zalo** và **Facebook**.
 - Chưa có kênh TikTok hoạt động.
 
-## 5. Thông tin cần bổ sung
-- Tên tiệm chính thức / logo: `[CẦN BỔ SUNG]`
-- Địa chỉ ở Huế: `[CẦN BỔ SUNG]`
-- Số Zalo / hotline: `[CẦN BỔ SUNG]`
-- Link Facebook, TikTok: `[CẦN BỔ SUNG]`
+## 5. Nhận diện & liên hệ (đã có)
+- **Tên thương hiệu:** HANH NGUYEN BROWS – Phun xăm thẩm mỹ
+- **Logo:** monogram "HN" màu vàng gold trên nền hồng phấn (file trong `assets/`)
+- **Màu thương hiệu:** hồng phấn `#fff1f8`, vàng gold `#c9a45c`, đỏ đô `#6e1a1d`
+- **Hotline đặt lịch:** 0909.789.992
+- **Zalo chăm sóc khách hàng:** 0903.804.758
+- **Facebook:** Mày đẹp Jamie - Hanh Nguyen – https://www.facebook.com/share/1HKXoz66um/
+
+## 5b. Thông tin còn cần bổ sung
+- Địa chỉ tiệm ở Huế: `[CẦN BỔ SUNG]`
+- Kênh TikTok (chưa tạo): `[CẦN BỔ SUNG]`
 - Bảng giá dịch vụ, học phí khóa học / workshop: `[CẦN BỔ SUNG]`
-- Ảnh trước/sau thật của khách (đã xin phép): `[CẦN BỔ SUNG]`
+- Ảnh chân dung, ảnh trước/sau thật của khách (đã xin phép): `[CẦN BỔ SUNG]`
 - App đang viết: tên, chức năng, công nghệ: `[CẦN BỔ SUNG]`
 
 ## 6. Lưu ý khi viết quảng cáo

@@ -3,18 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Master Hạnh Nguyễn – Thiết kế chân mày bằng AI · Hairstroke 0.16 · Silklips | Huế</title>
+<title>Hanh Nguyen Brows – Master Hạnh Nguyễn – Thiết kế chân mày bằng AI · Hairstroke 0.16 · Silklips | Huế</title>
 <meta name="description" content="Master Hạnh Nguyễn – 9 năm kinh nghiệm phun xăm thẩm mỹ. Thiết kế chân mày bằng công nghệ AI, đi sợi Hairstroke siêu mảnh 0.16, phun môi Silklips. Khóa học & workshop cho cơ sở phun xăm.">
-<meta property="og:title" content="Xem trước chân mày của bạn trước khi làm – Master Hạnh Nguyễn">
+<meta property="og:title" content="Xem trước chân mày của bạn trước khi làm – Hanh Nguyen Brows">
 <meta property="og:description" content="Thiết kế chân mày bằng AI · Hairstroke 0.16 · Silklips. 9 năm kinh nghiệm, đào tạo hàng trăm học viên.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#2a2220; --ink-soft:#5c4f4a; --muted:#8a7b74;
-    --cream:#fbf6f2; --sand:#f3e8e0; --rose:#c9897a; --rose-deep:#a5624f;
-    --gold:#b8935a; --line:#e8dbd2; --white:#fff;
+    --ink:#3a2a2a; --ink-soft:#5f4b4b; --muted:#8c7a7c;
+    --cream:#fff6fa; --sand:#fdeaf2; --rose:#c9a45c; --rose-deep:#7a1f22;
+    --gold:#c9a45c; --maroon:#6e1a1d; --line:#f1dbe4; --white:#fff;
     --r:18px; --shadow:0 10px 30px rgba(80,50,40,.10);
   }
   *{box-sizing:border-box;margin:0;padding:0}
@@ -29,15 +29,17 @@
   .lead{color:var(--ink-soft);font-size:1.08rem;max-width:62ch}
   section{padding:clamp(64px,9vw,110px) 0}
   .btn{display:inline-flex;align-items:center;gap:.5em;padding:.95em 1.6em;border-radius:999px;font-weight:600;font-size:.95rem;transition:.2s;border:1.5px solid transparent;cursor:pointer}
-  .btn-primary{background:var(--ink);color:var(--white)}
+  .btn-primary{background:var(--maroon);color:var(--white)}
   .btn-primary:hover{background:var(--rose-deep)}
   .btn-ghost{border-color:var(--ink);color:var(--ink);background:transparent}
   .btn-ghost:hover{background:var(--ink);color:var(--white)}
 
   /* header */
-  header{position:sticky;top:0;z-index:50;background:rgba(251,246,242,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  header{position:sticky;top:0;z-index:50;background:rgba(255,246,250,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
   .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
-  .logo{font-family:"Playfair Display",serif;font-size:1.3rem;font-weight:600}
+  .logo{display:flex;align-items:center;gap:12px;font-family:"Playfair Display",serif;font-size:1.15rem;font-weight:600;color:var(--maroon)}
+  .hero-logo{width:min(320px,70%);margin-bottom:22px}
+  .gold-text{background:linear-gradient(100deg,#a9813d,#e8c983 45%,#b18a45);-webkit-background-clip:text;background-clip:text;color:transparent}
   .logo small{display:block;font-family:"Be Vietnam Pro";font-size:.62rem;letter-spacing:.24em;color:var(--muted);font-weight:500;text-transform:uppercase;margin-top:-2px}
   .nav ul{display:flex;gap:28px;list-style:none;font-size:.92rem;font-weight:500}
   .nav ul a:hover{color:var(--rose-deep)}
@@ -62,9 +64,9 @@
   .compare figure{background:#fff;border-radius:14px;padding:10px;text-align:center;font-size:.8rem;color:var(--muted)}
 
   /* stats */
-  .stats{background:var(--ink);color:#f4ebe5;padding:44px 0}
+  .stats{background:var(--maroon);color:#f4ebe5;padding:44px 0}
   .stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
-  .stat b{display:block;font-family:"Playfair Display",serif;font-size:clamp(2rem,4vw,2.8rem);color:#e9c7b8;font-weight:500}
+  .stat b{display:block;font-family:"Playfair Display",serif;font-size:clamp(2rem,4vw,2.8rem);color:#e8c983;font-weight:500}
   .stat span{font-size:.88rem;opacity:.85}
   @media(max-width:720px){.stats-grid{grid-template-columns:1fr 1fr}}
 
@@ -72,7 +74,7 @@
   .tech-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:44px}
   .tech{background:var(--white);border:1px solid var(--line);border-radius:var(--r);padding:32px 28px;position:relative;transition:.25s}
   .tech:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
-  .tech.featured{background:var(--ink);color:#f4ebe5;border-color:var(--ink)}
+  .tech.featured{background:var(--maroon);color:#f4ebe5;border-color:var(--maroon)}
   .tech.featured p,.tech.featured li{color:#d9cbc3}
   .tech .num{font-family:"Playfair Display",serif;font-size:2.6rem;color:var(--rose);line-height:1}
   .tech h3{font-size:1.4rem;margin:.5em 0 .4em}
@@ -91,7 +93,7 @@
   .ctrl label{display:block;font-size:.8rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
   .chips{display:flex;flex-wrap:wrap;gap:8px}
   .chip{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:.5em 1em;font:inherit;font-size:.88rem;cursor:pointer;display:flex;align-items:center;gap:.5em}
-  .chip[aria-pressed="true"]{border-color:var(--ink);background:var(--ink);color:#fff}
+  .chip[aria-pressed="true"]{border-color:var(--maroon);background:var(--maroon);color:#fff}
   .dot{width:14px;height:14px;border-radius:50%;display:inline-block;border:1px solid rgba(0,0,0,.1)}
   .note{font-size:.8rem;color:var(--muted);margin-top:16px}
   .steps{counter-reset:s;list-style:none;margin-top:28px}
@@ -117,7 +119,7 @@
   @media(max-width:720px){.gallery{grid-template-columns:1fr 1fr}}
 
   /* academy */
-  .academy{background:var(--ink);color:#f4ebe5}
+  .academy{background:var(--maroon);color:#f4ebe5}
   .academy h2{color:#fff}
   .academy .lead{color:#d9cbc3}
   .academy .eyebrow{color:#e9c7b8}
@@ -127,7 +129,7 @@
   .course .who{font-size:.82rem;color:#e9c7b8;font-weight:600;letter-spacing:.05em;text-transform:uppercase}
   .course p,.course li{color:#d9cbc3;font-size:.93rem}
   .course ul{margin:1em 0 0 1.1em}
-  .academy .btn-primary{background:#e9c7b8;color:var(--ink)}
+  .academy .btn-primary{background:#e8c983;color:var(--ink)}
   .academy .btn-primary:hover{background:#fff}
   @media(max-width:900px){.course-grid{grid-template-columns:1fr}}
 
@@ -140,7 +142,7 @@
   details p{margin-top:10px;color:var(--ink-soft);font-size:.95rem}
 
   /* contact */
-  .contact-box{background:linear-gradient(135deg,var(--rose-deep),#7d4537);color:#fff;border-radius:28px;padding:clamp(32px,6vw,64px);display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
+  .contact-box{background:linear-gradient(135deg,#8a2a2d,#5a1416);color:#fff;border-radius:28px;padding:clamp(32px,6vw,64px);display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center}
   .contact-box h2{color:#fff}
   .contact-box p{opacity:.9}
   .channels{display:grid;gap:12px}
@@ -150,6 +152,7 @@
   .ico{width:38px;height:38px;border-radius:10px;background:#fff;color:var(--rose-deep);display:grid;place-items:center;font-weight:700;font-size:.8rem;flex:none}
   @media(max-width:860px){.contact-box{grid-template-columns:1fr}}
 
+  footer img{display:block}
   footer{padding:36px 0;text-align:center;color:var(--muted);font-size:.85rem}
 
   .float-zalo{position:fixed;right:18px;bottom:18px;z-index:60;background:#0068ff;color:#fff;border-radius:999px;padding:.85em 1.3em;font-weight:700;box-shadow:0 8px 24px rgba(0,104,255,.35);font-size:.92rem}
@@ -159,7 +162,7 @@
 
 <header>
   <div class="wrap nav">
-    <a href="#" class="logo">Hạnh Nguyễn<small>Master PMU · Huế</small></a>
+    <a href="#" class="logo"><img src="assets/logo-hn.png" alt="Hanh Nguyen Brows" style="height:40px;width:auto"><span>Hanh Nguyen Brows<small>Phun xăm thẩm mỹ · Huế</small></span></a>
     <ul>
       <li><a href="#ky-thuat">Kỹ thuật</a></li>
       <li><a href="#ai">Thiết kế AI</a></li>
@@ -175,7 +178,8 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow">Thiết kế chân mày bằng công nghệ AI</span>
+      <img class="hero-logo" src="assets/logo-wordmark.png" alt="Hanh Nguyen Brows">
+      <span class="eyebrow" style="display:block">Thiết kế chân mày bằng công nghệ AI</span>
       <h1>Nhìn thấy chân mày mới <em>trước khi làm</em></h1>
       <p class="lead">Không còn phải đoán. Trước khi đi kim, bạn được xem tả thực từng sợi chân mày trên chính gương mặt mình, thử nhiều dáng và màu cho tới khi ưng ý.</p>
       <div class="cta">
@@ -310,7 +314,7 @@
 <!-- MASTER -->
 <section id="master">
   <div class="wrap master-grid">
-    <div class="portrait">[Ảnh chân dung Master Hạnh Nguyễn]</div>
+    <div class="portrait" style="background:#fff1f8 url(assets/logo-full.jpg) center/cover;border:none;align-content:end;color:var(--maroon);font-size:.9rem">[Thay bằng ảnh chân dung Master Hạnh]</div>
     <div>
       <span class="eyebrow">Về Master</span>
       <h2>Hạnh Nguyễn: 9 năm cho từng sợi chân mày</h2>
@@ -398,24 +402,29 @@
         <p style="margin-top:14px;font-size:.9rem" id="address"></p>
       </div>
       <div class="channels">
-        <a class="channel js-zalo" href="#"><span class="ico">Zalo</span><span>Nhắn Zalo<small id="zaloLabel"></small></span></a>
-        <a class="channel" id="fbLink" href="#" target="_blank" rel="noopener"><span class="ico">f</span><span>Facebook<small>Xem khách hàng &amp; đánh giá</small></span></a>
+        <a class="channel" id="telLink" href="#"><span class="ico">☎</span><span>Gọi đặt lịch<small id="telLabel"></small></span></a>
+        <a class="channel js-zalo" href="#"><span class="ico">Zalo</span><span>Zalo chăm sóc khách hàng<small id="zaloLabel"></small></span></a>
+        <a class="channel" id="fbLink" href="#" target="_blank" rel="noopener"><span class="ico">f</span><span>Facebook<small id="fbLabel"></small></span></a>
         <a class="channel" id="ttLink" href="#" target="_blank" rel="noopener"><span class="ico">TT</span><span>TikTok<small id="ttLabel"></small></span></a>
       </div>
     </div>
   </div>
 </section>
 
-<footer>© <span id="yr"></span> Master Hạnh Nguyễn · Phun xăm thẩm mỹ · Huế</footer>
+<footer><img src="assets/logo-hn.png" alt="" style="height:44px;width:auto;margin:0 auto 10px">© <span id="yr"></span> Hanh Nguyen Brows · Master Hạnh Nguyễn · Phun xăm thẩm mỹ · Huế<br>Hotline 0909.789.992 · Zalo CSKH 0903.804.758</footer>
 <a class="float-zalo js-zalo" href="#">Zalo</a>
 
 <script>
 /* ====== CẤU HÌNH: chỉ cần sửa ở đây ====== */
 const CONFIG = {
-  zaloPhone: "0900000000",                    // [CẦN BỔ SUNG] số Zalo
-  facebook:  "https://facebook.com/",         // [CẦN BỔ SUNG] link Facebook
+  phone:     "0909789992",                    // Hotline đặt lịch
+  phoneLabel:"0909.789.992",
+  zaloPhone: "0903804758",                    // Zalo chăm sóc khách hàng
+  zaloLabel: "0903.804.758",
+  facebook:  "https://www.facebook.com/share/1HKXoz66um/",
+  facebookName: "Mày đẹp Jamie - Hanh Nguyen",
   tiktok:    "https://www.tiktok.com/@",      // [CẦN BỔ SUNG] link TikTok
-  tiktokHandle: "@hanhnguyen.brow",           // [CẦN BỔ SUNG] tên TikTok
+  tiktokHandle: "Sắp ra mắt",                 // [CẦN BỔ SUNG] tên TikTok khi tạo kênh
   address:   "Địa chỉ: [CẦN BỔ SUNG], TP. Huế"
 };
 /* ========================================= */
@@ -423,7 +432,10 @@ const CONFIG = {
 document.querySelectorAll(".js-zalo").forEach(a => { a.href = "https://zalo.me/" + CONFIG.zaloPhone; a.target = "_blank"; a.rel = "noopener"; });
 document.getElementById("fbLink").href = CONFIG.facebook;
 document.getElementById("ttLink").href = CONFIG.tiktok;
-document.getElementById("zaloLabel").textContent = CONFIG.zaloPhone;
+document.getElementById("zaloLabel").textContent = CONFIG.zaloLabel;
+document.getElementById("telLink").href = "tel:" + CONFIG.phone;
+document.getElementById("telLabel").textContent = CONFIG.phoneLabel;
+document.getElementById("fbLabel").textContent = CONFIG.facebookName;
 document.getElementById("ttLabel").textContent = CONFIG.tiktokHandle;
 document.getElementById("address").textContent = CONFIG.address;
 document.getElementById("yr").textContent = new Date().getFullYear();
