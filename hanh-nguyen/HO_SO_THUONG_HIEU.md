@@ -37,6 +37,7 @@
 - **Địa chỉ:** 293 Điện Biên Phủ, phường Trường An, TP. Huế
 - **Hotline / Zalo:** 0903.804.758
 - **Facebook:** Mày đẹp Jamie - Hanh Nguyen – https://www.facebook.com/share/1HKXoz66um/
+- **Ảnh chân dung:** `assets/master-hanh.jpg`
 - Tên cũ trên ảnh: "JAMIE Hanhnguyen – Semi-permanent"
 
 ## 5b. Ảnh tác phẩm đã dùng trên web (`assets/`)
@@ -47,7 +48,6 @@ phun mày shading + môi (ngay sau làm → sau 2 tuần), phun môi khử thâm
 ## 5c. Thông tin còn cần bổ sung
 - Kênh TikTok (chưa tạo)
 - Bảng giá dịch vụ, học phí khóa học / workshop
-- Ảnh chân dung Master Hạnh
 - App đang viết: tên, chức năng, công nghệ
 
 ## 6. Lưu ý khi viết quảng cáo
