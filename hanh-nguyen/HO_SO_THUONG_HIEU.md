@@ -47,8 +47,21 @@ phun mày shading + môi (ngay sau làm → sau 2 tuần), phun môi khử thâm
 
 ## 5c. Thông tin còn cần bổ sung
 - Kênh TikTok (chưa tạo)
-- Bảng giá dịch vụ, học phí khóa học / workshop
+- Học phí khóa học / workshop
+- Giá đã gồm dặm lại chưa; thiết kế AI miễn phí hay tính riêng
 - App đang viết: tên, chức năng, công nghệ
+
+## 5d. Bảng giá (chị Hạnh cung cấp 04/12/2026)
+| Dịch vụ | Giá gốc | Giá ưu đãi chị đưa | Giá đăng web (làm tròn kích cầu) |
+|---|---|---|---|
+| Mày sợi Hairstroke size 0.16 | 4.500.000 | 2.500.000 | 2.490.000 |
+| Phun môi Silklips | 5.000.000 | 3.000.000 | 2.990.000 |
+| Laser xóa sửa chân mày (liệu trình 2–3 buổi) | – | 999.000 | 999.000 |
+| Phun mí mở tròng | 2.000.000 | 1.200.000 | 1.190.000 |
+| Phun mí Softline | 3.000.000 | 1.800.000 | 1.790.000 |
+
+Ưu đãi trên web: "Ưu đãi mở lịch đón Tết", hạn 31/01/2027 (chị có thể đổi trong trang quản trị).
+Nội dung web nằm trong `content/*.json`, sửa qua trang quản trị `admin/` – xem `HUONG_DAN_QUAN_TRI.md`.
 
 ## 6. Lưu ý khi viết quảng cáo
 Quy định quảng cáo dịch vụ thẩm mỹ ở Việt Nam và chính sách của TikTok/Facebook hạn chế các cam kết tuyệt đối.
