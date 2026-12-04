@@ -13,7 +13,7 @@ Số phiếu: __________  Ngày: ____/____/______
 |---|---|
 | Họ và tên khách | ______________________________________ |
 | Điện thoại / Zalo | ______________________________________ |
-| Dịch vụ | ☐ Phun mày ☐ Phun môi ☐ Phun mí/eyeliner ☐ Xăm nghệ thuật ☐ Xóa xăm |
+| Dịch vụ | ☐ Phun mày ☐ Phun môi ☐ Phun mí/eyeliner ☐ Xóa xăm |
 
 Tiệm **luôn** chụp ảnh trước/sau để **lưu hồ sơ nội bộ** (theo dõi kết quả, dặm lại, xử lý khiếu nại). Ảnh lưu hồ sơ **không được đăng công khai** nếu quý khách không đồng ý dưới đây.
 

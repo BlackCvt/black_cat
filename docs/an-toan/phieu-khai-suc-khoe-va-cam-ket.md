@@ -22,7 +22,7 @@ Số phiếu: __________  Ngày: ____/____/______
 
 ## PHẦN B. DỊCH VỤ ĐĂNG KÝ
 
-☐ Phun mày  ☐ Phun môi  ☐ Phun mí / eyeliner  ☐ Xăm nghệ thuật  ☐ Xóa xăm  ☐ Dặm lại
+☐ Phun mày  ☐ Phun môi  ☐ Phun mí / eyeliner  ☐ Xóa xăm  ☐ Dặm lại
 
 Vị trí/mô tả: ____________________________________________________________
 

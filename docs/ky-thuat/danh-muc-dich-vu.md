@@ -109,7 +109,7 @@
 
 ### 4.1. Laser xóa hình xăm
 - **Mô tả cho khách:** Năng lượng laser phá vỡ hạt mực thành hạt nhỏ để cơ thể đào thải dần qua nhiều buổi.
-- **Phù hợp với:** người muốn xóa hoặc làm mờ hình xăm để xăm phủ (cover-up).
+- **Phù hợp với:** người muốn xóa hoặc làm mờ hình xăm cũ không còn phù hợp (tiệm không nhận xăm phủ).
 - **Quá trình lành:** ngay sau chiếu vùng da ửng đỏ, có thể trắng tạm thời, sưng nhẹ; 1–2 tuần có thể đóng vảy/phồng rộp nhẹ; màu mờ dần trong nhiều tuần giữa các buổi.
 - **Trung thực với khách:** không cam kết xóa sạch 100%; số buổi phụ thuộc màu mực, độ sâu, loại mực, vị trí, cơ địa; có thể để lại thay đổi sắc tố da (thâm/trắng) tạm thời hoặc lâu dài.
 - **Pháp lý & thiết bị:** máy laser phải có nguồn gốc rõ ràng, được phép lưu hành; người vận hành được đào tạo. Laser là thiết bị có rủi ro – **[CẦN MASTER XÁC NHẬN] tiệm có đủ điều kiện, giấy phép theo quy định hiện hành hay không**; nếu không, giới thiệu khách đến cơ sở y tế/da liễu phù hợp.
@@ -122,25 +122,7 @@
 
 ---
 
-## 5. Xăm nghệ thuật
-
-| Phong cách / kích thước | Tiệm có làm? | Thời gian thực hiện (tham khảo) | Lịch dặm | Độ bền |
-|-------------------------|:-----------:|-------------------------------|----------|--------|
-| Fineline / minimalist / chữ nhỏ (≤ 5 cm) | [CẦN MASTER XÁC NHẬN] | ~30 phút – 1,5 giờ | 4 – 8 tuần nếu cần | Lâu dài; nét mảnh có thể nhòe, nhạt theo năm |
-| Hình vừa (5 – 15 cm), blackwork, old school | [CẦN MASTER XÁC NHẬN] | ~2 – 5 giờ | 4 – 8 tuần nếu cần | Lâu dài; màu nhạt dần theo nắng, tuổi |
-| Hình lớn / realism / màu (> 15 cm, cả mảng) | [CẦN MASTER XÁC NHẬN] | Nhiều buổi, mỗi buổi ~3 – 5 giờ | Theo từng phiên | Lâu dài |
-| Xăm phủ (cover-up) | [CẦN MASTER XÁC NHẬN] | Tùy hình cũ | Theo từng phiên | Lâu dài; có thể cần laser làm mờ trước |
-
-[CẦN MASTER XÁC NHẬN toàn bộ bảng]
-
-- **Mô tả cho khách:** Hình xăm được thiết kế riêng theo câu chuyện và phong cách của bạn, đảm bảo an toàn từng chi tiết.
-- **Phù hợp với:** người **đủ 18 tuổi** (hoặc theo chính sách tiệm, có giấy tờ tùy thân) [CẦN MASTER XÁC NHẬN], đã cân nhắc kỹ vị trí và ý nghĩa.
-- **Quá trình lành:** ngày 1–3 rỉ dịch, ửng đỏ; ngày 4–14 bong vảy, ngứa (không gãi); ~2–4 tuần lớp ngoài lành; ~1–3 tháng lành sâu hoàn toàn. [CẦN MASTER XÁC NHẬN]
-- **Brief thiết kế:** xem [mau-brief-hinh-xam.md](mau-brief-hinh-xam.md).
-
----
-
-## 6. Chống chỉ định & hoãn làm (áp dụng mọi dịch vụ)
+## 5. Chống chỉ định & hoãn làm (áp dụng mọi dịch vụ)
 
 > Tiệm **không chẩn đoán y khoa**. Danh sách dưới đây để sàng lọc; khi nghi ngờ → **hoãn** và đề nghị khách hỏi ý kiến bác sĩ. Danh sách chuẩn và mẫu phiếu cam kết theo `../an-toan/`. [CẦN MASTER XÁC NHẬN]
 

@@ -27,7 +27,6 @@ Cơ sở: sau phun, vùng làm thường bong vảy trong khoảng 5–10 ngày,
 | Phun mày, phun mí/eyeliner | Trước 10/01/2027 | **24/01/2027** (khoảng 13 ngày trước Tết) | Đủ thời gian bong vảy cơ bản trước Tết |
 | Muốn dặm lại trước Tết | Làm buổi đầu trước 20/12/2026 | **Buổi đầu trước 25/12/2026** | Khoảng cách dặm do Master quyết định |
 | Xóa xăm | Đặt càng sớm càng tốt | **24/01/2027** cho buổi cuối trước Tết | Xóa xăm thường cần nhiều buổi; không hứa xóa sạch trước Tết |
-| Xăm nghệ thuật | Trước 15/01/2027 | **24/01/2027** | Hình lớn cần tư vấn và chia buổi |
 | 25/01 – 04/02/2027 | — | Chỉ nhận: tư vấn, [dặm nhẹ — chủ tiệm quyết], đặt lịch khai xuân | Truyền thông “đặt lịch đầu năm” |
 | Nghỉ Tết | — | [Chủ tiệm quyết ngày nghỉ, ngày mở lại — gợi ý mở lại mùng 6 (11/02) hoặc mùng 8 (13/02)] | Đăng thông báo trước ít nhất 7 ngày |
 
@@ -90,7 +89,7 @@ Mã caption C1–C10 và kịch bản V1–V5 xem trong `caption-va-kich-ban-vid
 | T5 24/12 | FBP + TT | Ảnh/Reels | Chúc Noel nhẹ nhàng | “Giáng sinh an lành từ Phun Xăm Hạnh Nguyễn.” | Thả tim |
 | T6 25/12 | FBP + ZL | Bài nhắc | Ưu đãi — hôm nay là mốc cuối buổi đầu để kịp dặm trước Tết | “Nếu muốn dặm lại trước Tết, hôm nay là ngày đẹp để bắt đầu.” | Gọi/Zalo 0903.804.758 |
 | T7 26/12 | TT | Video (V4) | Kiến thức — chăm sóc môi sau phun | “3 điều nên làm và 3 điều nên tránh sau khi phun môi.” | Lưu video |
-| CN 27/12 | FBP | Album | Kết quả — xăm nghệ thuật nhỏ (khách đồng ý) | “Hình xăm nhỏ, câu chuyện lớn.” | Gửi ý tưởng qua Zalo |
+| CN 27/12 | FBP | Album | Kết quả — xóa/làm nhạt mày cũ trước khi phun lại (khách đồng ý) | “Mày cũ được làm nhạt từng bước, tạo nền cho dáng mày mới hài hòa.” | Gửi ảnh mày cũ qua Zalo |
 
 ### Tuần 5 (28/12/2026 – 03/01/2027) — Tết Dương lịch
 
@@ -138,7 +137,7 @@ Mã caption C1–C10 và kịch bản V1–V5 xem trong `caption-va-kich-ban-vid
 | T5 21/01 | TT | Video 15s | Kiến thức — chăm sóc mày sau phun | “Để mày bong đẹp, nhớ những điều này.” | Lưu video |
 | T6 22/01 | FBP + FBM | Ảnh | Rằm tháng Chạp — lời chúc | “Rằm tháng Chạp an yên.” | Thả tim |
 | T7 23/01 | FBP + TT | Bài + video | Ưu đãi — “ngày mai là hạn chót mày/mí” | “Phun mày/mí đón Tết: còn 1 ngày.” | Zalo |
-| CN 24/01 | FBP + ZL | Bài nhắc | **Hạn chót phun mày, mí, xóa xăm, xăm nghệ thuật trước Tết** | “Cảm ơn mọi người đã tin tưởng. Từ 25/01 tiệm nhận tư vấn và đặt lịch khai xuân.” | Đặt lịch sau Tết qua Zalo |
+| CN 24/01 | FBP + ZL | Bài nhắc | **Hạn chót phun mày, mí, xóa xăm trước Tết** | “Cảm ơn mọi người đã tin tưởng. Từ 25/01 tiệm nhận tư vấn và đặt lịch khai xuân.” | Đặt lịch sau Tết qua Zalo |
 
 ### Tuần 9 (25/01 – 31/01/2027) — Chăm sóc & ông Táo (30/01)
 

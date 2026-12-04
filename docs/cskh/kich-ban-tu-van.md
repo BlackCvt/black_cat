@@ -14,10 +14,10 @@
 | Mục | Nội dung |
 |---|---|
 | Giờ mở cửa | [GIỜ MỞ CỬA – ví dụ: 8h00–20h00, các ngày trong tuần] **[CHỦ TIỆM ĐIỀN]** |
-| Bảng giá từng dịch vụ | [GIÁ PHUN MÀY], [GIÁ PHUN MÔI], [GIÁ PHUN MÍ], [GIÁ XĂM – theo kích thước/độ chi tiết], [GIÁ XÓA XĂM/XÓA MÀY – theo buổi] **[CHỦ TIỆM ĐIỀN]** |
+| Bảng giá từng dịch vụ | [GIÁ PHUN MÀY], [GIÁ PHUN MÔI], [GIÁ PHUN MÍ], [GIÁ XÓA XĂM/XÓA MÀY – theo buổi] **[CHỦ TIỆM ĐIỀN]** |
 | Giá đã gồm dặm lại chưa | [CÓ/KHÔNG – dặm lần 1 miễn phí trong bao nhiêu ngày] **[CHỦ TIỆM ĐIỀN]** |
 | Chính sách đặt cọc | [SỐ TIỀN CỌC], [HÌNH THỨC: chuyển khoản STK…/tại tiệm], [THỜI HẠN giữ lịch], [ĐỔI LỊCH: báo trước bao lâu thì giữ cọc], [HỦY LỊCH: cọc xử lý thế nào] **[CHỦ TIỆM ĐIỀN]** |
-| Thời gian một buổi | Mày: [~X giờ], Môi: [~X giờ], Mí: [~X giờ], Xăm: [tùy hình], Xóa: [~X phút] **[CHỦ TIỆM ĐIỀN]** |
+| Thời gian một buổi | Mày: [~X giờ], Môi: [~X giờ], Mí: [~X giờ], Xóa: [~X phút] **[CHỦ TIỆM ĐIỀN]** |
 | Bảo hành / chính sách sửa | [NỘI DUNG BẢO HÀNH] **[CHỦ TIỆM ĐIỀN]** |
 | Chương trình ưu đãi hiện hành | [ƯU ĐÃI – nếu có, có thời hạn rõ ràng] **[CHỦ TIỆM ĐIỀN]** |
 
@@ -45,7 +45,7 @@
 ### 2.1. Inbox (Zalo/Messenger) – tin đầu tiên
 
 ```
-Dạ em chào chị ạ, em là [TÊN NHÂN VIÊN] bên Phun Xăm Hạnh Nguyễn (293 Điện Biên Phủ, Huế). Chị đang quan tâm dịch vụ nào để em tư vấn kỹ cho mình ạ: phun mày, phun môi, phun mí, xăm hình hay xóa xăm/xóa mày cũ ạ?
+Dạ em chào chị ạ, em là [TÊN NHÂN VIÊN] bên Phun Xăm Hạnh Nguyễn (293 Điện Biên Phủ, Huế). Chị đang quan tâm dịch vụ nào để em tư vấn kỹ cho mình ạ: phun mày, phun môi, phun mí hay xóa xăm/xóa mày cũ ạ?
 ```
 
 ### 2.2. Hỏi nhu cầu theo dịch vụ
@@ -65,11 +65,6 @@ Dạ chị muốn màu môi tự nhiên (hồng nhạt, cam đào…) hay màu r
 Dạ chị thích kiểu mí mảnh tự nhiên (chân mi) hay có đuôi nhẹ ạ? Mắt chị có hay bị đỏ, kích ứng, hoặc đang đeo lens/vừa phẫu thuật mắt không ạ?
 ```
 
-**Xăm nghệ thuật**
-```
-Dạ anh/chị đã có ý tưởng hoặc hình mẫu chưa ạ? Anh/chị muốn xăm ở vị trí nào, kích thước khoảng bao nhiêu cm, màu hay trắng đen ạ? Có ảnh tham khảo thì gửi em để Master Hạnh xem và báo giá sát nhất nha.
-```
-
 **Xóa xăm / xóa mày cũ**
 ```
 Dạ chị gửi em ảnh vùng cần xóa (chụp rõ, đủ sáng) giúp em nha. Hình/mày này làm khoảng bao lâu rồi, màu gì, đã từng xóa lần nào chưa ạ? Thợ cần xem để báo chị dự kiến số buổi.
@@ -82,7 +77,7 @@ Dạ chị gửi em ảnh vùng cần xóa (chụp rõ, đủ sáng) giúp em nh
 Khi gọi điện:
 - Ghi lại: tên, số điện thoại/Zalo, dịch vụ, tình trạng (đã làm trước chưa), ngày giờ mong muốn.
 - Xin Zalo để gửi ảnh mẫu, bảng giá, hướng dẫn trước khi làm: *"Dạ em xin phép kết bạn Zalo số này để gửi chị mẫu và hướng dẫn trước khi làm nha chị."*
-- Không báo giá "đoán" qua điện thoại nếu chưa xem ảnh với các dịch vụ xăm/xóa/sửa – hẹn gửi ảnh qua Zalo.
+- Không báo giá "đoán" qua điện thoại nếu chưa xem ảnh với các dịch vụ xóa/sửa – hẹn gửi ảnh qua Zalo.
 
 ---
 
@@ -158,9 +153,9 @@ Dạ phun mày bên em mất khoảng [THỜI GIAN] chị nhé. Thợ sẽ đo v
 Dạ chi phí [TÊN DỊCH VỤ] bên em là [GIÁ], đã bao gồm [GỒM NHỮNG GÌ – ví dụ: thuốc tê, kem dưỡng, 1 lần dặm trong X ngày] ạ. [ƯU ĐÃI nếu có, ghi rõ thời hạn]. Chị muốn em giữ lịch ngày nào để mình qua tiệm ạ?
 ```
 
-**Với xăm/xóa/sửa (cần xem ảnh):**
+**Với xóa/sửa (cần xem ảnh):**
 ```
-Dạ với [xăm hình/xóa/sửa] thì chi phí phụ thuộc kích thước, màu mực và tình trạng da nên em cần xem ảnh để báo chính xác ạ. Chị gửi em ảnh rõ nét, Master Hạnh xem xong em báo ngay chị nha.
+Dạ với [xóa/sửa] thì chi phí phụ thuộc kích thước, màu mực và tình trạng da nên em cần xem ảnh để báo chính xác ạ. Chị gửi em ảnh rõ nét, Master Hạnh xem xong em báo ngay chị nha.
 ```
 
 > Không báo giá thấp hơn bảng giá, không hứa giảm giá nếu chưa được quản lý duyệt.
@@ -230,7 +225,7 @@ Dạ hiện bên em có [ƯU ĐÃI ĐANG CÓ – nếu có]. Nếu chưa tiện 
 Dạ chị yên tâm, trước khi làm bên em có ủ tê để giảm cảm giác khó chịu. Đa số khách chỉ thấy hơi châm chích nhẹ, mức độ tùy cơ địa từng người ạ. Trong lúc làm nếu chị thấy khó chịu cứ báo thợ, thợ sẽ dừng lại, ủ tê thêm cho chị ạ.
 ```
 
-> Không nói "không đau chút nào". Riêng xăm hình lớn và xóa xăm có thể khó chịu hơn – nói thật với khách.
+> Không nói "không đau chút nào". Riêng xóa xăm có thể khó chịu hơn – nói thật với khách.
 
 ### 8.4. Khách đã làm hỏng ở nơi khác, muốn sửa
 

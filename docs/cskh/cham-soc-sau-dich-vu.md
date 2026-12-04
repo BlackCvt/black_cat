@@ -116,34 +116,7 @@ Dạ với các dấu hiệu chị mô tả, em không dám tự đánh giá ạ
 
 ---
 
-### B4. Xăm nghệ thuật
-
-**Quá trình lành (tham khảo):**
-| Thời gian | Biểu hiện thường gặp |
-|---|---|
-| Ngày 1–3 | Đỏ, hơi sưng, rịn dịch/mực, cảm giác như bỏng nắng nhẹ. |
-| Ngày 4–7 | Khô, bắt đầu đóng vảy mỏng, ngứa. |
-| Ngày 7–14 | Bong vảy, da hơi bóng, màu hơi mờ đục. |
-| Tuần 3–4 | Bề mặt lành; màu trong và rõ dần. |
-| Tuần 4–8 | Lớp da bên dưới lành hoàn toàn → kiểm tra, **dặm/chỉnh** nếu cần. |
-
-**Nên:**
-- Giữ băng/màng bọc theo thời gian thợ dặn **[CHỦ TIỆM ĐIỀN: loại băng và thời gian]**.
-- Rửa nhẹ bằng nước sạch và xà phòng dịu, không mùi; thấm khô bằng khăn giấy sạch.
-- Bôi lớp mỏng kem dưỡng tiệm phát **[TÊN SẢN PHẨM – CHỦ TIỆM ĐIỀN]**, không bôi quá dày.
-- Mặc quần áo rộng, thoáng, sạch che vùng xăm.
-
-**Không nên:**
-- Gãi, cạy vảy, chà khăn mạnh.
-- Ngâm nước lâu: bơi, tắm bồn, tắm biển, xông hơi trong ~2–3 tuần.
-- Phơi nắng trực tiếp; sau khi lành hẳn nên dùng kem chống nắng để giữ màu.
-- Tập luyện ra nhiều mồ hôi, cọ xát vùng xăm vài ngày đầu.
-
-**Dặm lại:** kiểm tra sau khoảng 4–8 tuần. **[CHỦ TIỆM ĐIỀN]**
-
----
-
-### B5. Xóa xăm / xóa mày cũ
+### B4. Xóa xăm / xóa mày cũ
 
 > **[CHỦ TIỆM ĐIỀN]** Ghi rõ phương pháp xóa tiệm dùng (laser, xóa bằng dung dịch…). Hướng dẫn dưới đây là chung, thợ chính phải điều chỉnh theo phương pháp thực tế.
 
@@ -205,17 +178,7 @@ Môi sưng nhiều, mụn nước chùm, chảy mủ, sốt: đến cơ sở y t
 Mắt đỏ nhiều, đau mắt, chảy ghèn, nhìn mờ: đến cơ sở y tế/bác sĩ mắt ngay và nhắn tiệm 0903.804.758.
 ```
 
-### C4. Xăm hình
-```
-[Phun Xăm Hạnh Nguyễn] Chăm sóc hình xăm:
-- Giữ băng [X giờ], sau đó rửa nhẹ nước sạch + xà phòng dịu, thấm khô.
-- Bôi kem dưỡng lớp mỏng [X lần/ngày].
-- KHÔNG gãi/cạy vảy, không bơi/tắm biển/xông hơi 2–3 tuần, tránh nắng.
-- Mặc đồ rộng, thoáng. Bong vảy 1–2 tuần, màu hơi mờ rồi rõ lại – bình thường ạ.
-Sưng đỏ lan rộng, chảy mủ, sốt: đến cơ sở y tế ngay và nhắn tiệm 0903.804.758.
-```
-
-### C5. Xóa xăm / xóa mày
+### C4. Xóa xăm / xóa mày
 ```
 [Phun Xăm Hạnh Nguyễn] Chăm sóc sau xóa:
 - Giữ sạch, khô; bôi sản phẩm tiệm phát theo hướng dẫn.

@@ -34,7 +34,7 @@
 |---|---|---|---|---|
 | A. Phụ nữ đi làm 25–45 tuổi (văn phòng, giáo viên, kinh doanh, ngân hàng) | Bận rộn, muốn tiết kiệm thời gian trang điểm | Sợ mày “đậm, cứng, lỗi mốt”; sợ đau; cần lịch cuối tuần/chiều tối | “Thức dậy đã có dáng mày gọn gàng”, nhấn mạnh tự nhiên | Facebook Page, Zalo |
 | B. Phụ nữ trung niên 45–60 tuổi | Môi thâm, mày thưa, quen tiệm qua người quen | Cần tin tưởng, an toàn, người làm có kinh nghiệm | Uy tín Master, an toàn vệ sinh, tư vấn kỹ | Facebook cá nhân Master, Zalo |
-| C. Sinh viên – người trẻ 18–25 (các trường ĐH Huế) | Thích xu hướng, xem TikTok | Ngân sách vừa phải, muốn môi tươi, xăm nghệ thuật nhỏ | Video xu hướng, màu môi trẻ trung, xăm mini | TikTok |
+| C. Sinh viên – người trẻ 18–25 (các trường ĐH Huế) | Thích xu hướng, xem TikTok | Ngân sách vừa phải, muốn môi tươi | Video xu hướng, màu môi trẻ trung | TikTok |
 | D. Cô dâu & người chuẩn bị sự kiện (cưới, Tết, kỷ yếu) | Có hạn chót rõ ràng | Cần lên lịch đúng thời gian để kịp lành | Lịch trình “ngược từ ngày cưới/ngày Tết” | Facebook Page, Zalo |
 | E. Khách cần xóa xăm / sửa mày cũ hỏng | Đã từng làm ở nơi khác, có tâm lý e ngại | Muốn biết số buổi, mức độ, rủi ro | Tư vấn trung thực, không hứa xóa sạch, xem tình trạng trực tiếp | Zalo (tư vấn riêng), Facebook Page |
 | F. Việt kiều / người Huế làm xa về quê ăn Tết | Thời gian ở Huế ngắn | Cần đặt lịch trước, làm nhanh gọn | “Về Huế ăn Tết — đặt lịch trước qua Zalo” | Facebook, Zalo |

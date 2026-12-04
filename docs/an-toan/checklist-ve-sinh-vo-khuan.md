@@ -2,7 +2,7 @@
 
 **Phun Xăm Hạnh Nguyễn** – 293 Điện Biên Phủ, phường Trường An, TP. Huế – ĐT/Zalo: 0903.804.758
 
-> Áp dụng cho: phun mày, phun môi, phun mí/eyeliner, xăm nghệ thuật, xóa xăm.
+> Áp dụng cho: phun mày, phun môi, phun mí/eyeliner, xóa xăm.
 > Cách dùng: in khổ A4, dán tại khu vực làm việc. Mỗi ô `☐` tích `✓` khi đã làm. Người thực hiện ký tắt cuối mỗi bảng.
 > Nguyên tắc vàng: **Một khách – một bộ kim/cartridge mới – một cốc mực mới – một bộ màng bọc mới.** Không có ngoại lệ.
 

@@ -23,8 +23,7 @@
 ### Bước 1. Tư vấn & sàng lọc
 - [ ] Chào đón, mời khách ngồi khu tư vấn, hỏi nhu cầu, mong muốn, ảnh tham khảo.
 - [ ] Điền **phiếu thông tin & sức khỏe** (mẫu theo `../an-toan/`): tiền sử dị ứng, bệnh lý, thuốc đang dùng, mang thai/cho con bú, sẹo lồi, thủ thuật thẩm mỹ gần đây.
-- [ ] Đối chiếu danh sách chống chỉ định (xem `danh-muc-dich-vu.md` mục 6) → **STOP-1** nếu có.
-- [ ] Kiểm tra giấy tờ tùy thân với xăm nghệ thuật (độ tuổi). [CẦN MASTER XÁC NHẬN chính sách]
+- [ ] Đối chiếu danh sách chống chỉ định (xem `danh-muc-dich-vu.md` mục 5) → **STOP-1** nếu có.
 - [ ] Đánh giá vùng làm: loại da (khô/thường/dầu), sắc tố, mày/môi/mí cũ, sẹo.
 - [ ] Giải thích trung thực: quá trình lành, khả năng màu nhạt/không đều sau bong, cần dặm, độ bền tùy cơ địa.
 - [ ] Chụp ảnh **trước khi làm** (ánh sáng chuẩn, cùng góc) – xin đồng ý lưu ảnh / đăng ảnh (tách riêng 2 quyền).
@@ -106,17 +105,6 @@
 | 5 | Làm mát/chườm lạnh, thoa sản phẩm phục hồi theo hướng dẫn; băng nếu cần. |
 | 6 | Không cạy vảy, không chọc mụn nước; tránh nắng tuyệt đối vùng xóa; giữ sạch khô. |
 | 7 | Hẹn buổi sau: xăm thân 6–8 tuần, mày 4–6 tuần. [CẦN MASTER XÁC NHẬN] |
-
-### B5. Xăm nghệ thuật
-| Bước | Điểm riêng |
-|------|-----------|
-| 1 | Kiểm tra độ tuổi; làm **brief thiết kế** theo `mau-brief-hinh-xam.md`. Đánh giá vùng da (nốt ruồi, sẹo, vết rạn, giãn tĩnh mạch – tránh xăm đè lên nốt ruồi). |
-| 2 | Duyệt mẫu cuối (bản in đúng tỉ lệ); **dán stencil**, khách đứng/ngồi tự nhiên soi gương; chỉnh vị trí đến khi đồng ý → ký duyệt. |
-| 3 | Cạo lông vùng xăm bằng dao cạo dùng 1 lần; sát khuẩn; tê bôi chỉ khi khách yêu cầu và tiệm cho phép. [CẦN MASTER XÁC NHẬN] |
-| 4 | Thứ tự: viền (lining) → tô bóng (shading) → màu. Lau mực bằng giấy/khăn dùng 1 lần. Cho khách nghỉ giữa giờ với buổi dài. |
-| 5 | Băng màng chuyên dụng (second skin) hoặc màng bọc theo hướng dẫn. [CẦN MASTER XÁC NHẬN] |
-| 6 | Gỡ băng đúng giờ, rửa nhẹ bằng xà phòng dịu, thấm khô, thoa mỏng kem dưỡng phù hợp; không ngâm nước (bồn tắm, hồ bơi, biển) ~2–3 tuần; không gãi/cạy vảy; tránh nắng, sau khi lành dùng kem chống nắng. |
-| 7 | Hẹn kiểm tra/dặm (nếu cần) sau 4–8 tuần. [CẦN MASTER XÁC NHẬN chính sách dặm] |
 
 ---
 

@@ -54,17 +54,11 @@ Phun sát chân mi giúp hàng mi trông dày và đôi mắt có hồn hơn, m�
 - Đuôi mí thanh, hài hòa với dáng mắt
 - Tiết kiệm thời gian trang điểm
 
-## Xăm nghệ thuật
-Mỗi hình xăm được thiết kế riêng dựa trên ý tưởng và câu chuyện của bạn – từ fineline, chữ, minimalist đến blackwork, old school. Bạn duyệt mẫu và vị trí trước khi bắt đầu.
-- Tư vấn ý tưởng, thiết kế riêng, không sao chép
-- Kim dùng một lần, mở trước mặt khách
-- Hướng dẫn chăm sóc và hẹn kiểm tra sau khi lành
-
 ## Xóa xăm bằng laser
-Làm mờ dần hình xăm không còn phù hợp qua nhiều buổi, hoặc làm nhạt để xăm phủ hình mới. Số buổi phụ thuộc màu mực, độ sâu và cơ địa.
+Làm mờ dần hình xăm không còn phù hợp qua nhiều buổi. Số buổi phụ thuộc màu mực, độ sâu và cơ địa.
 - Đánh giá hình xăm và tư vấn lộ trình trung thực
 - Thiết bị có nguồn gốc rõ ràng
-- Có thể kết hợp làm nhạt để xăm phủ
+- Tư vấn trung thực về số buổi cần thiết trước khi bắt đầu
 
 ## Xóa / làm nhạt mày cũ
 Xử lý mày cũ bị xanh, đỏ, lệch dáng hoặc quá đậm, tạo nền sạch để có dáng mày mới hài hòa. Lộ trình được tư vấn sau khi xem trực tiếp mày của bạn.

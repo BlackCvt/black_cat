@@ -16,7 +16,7 @@
 
 ## Hạn chót đặt lịch đề xuất (Master xác nhận)
 - Phun môi: **20/01/2027**
-- Phun mày, phun mí/eyeliner, xóa xăm, xăm nghệ thuật: **24/01/2027**
+- Phun mày, phun mí/eyeliner, xóa xăm: **24/01/2027**
 - Muốn dặm lại trước Tết (khách làm lần đầu): bắt đầu trước **25/12/2026**
 - Lý tưởng để màu ổn định nhất vào Tết: trước **10/01/2027**
 

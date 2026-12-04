@@ -1,7 +1,7 @@
 # Chương trình ưu đãi Tết Đinh Mùi 2027 — Phun Xăm Hạnh Nguyễn
 
 > Tài liệu đề xuất. **Mọi mức giảm, giá trị quà, số lượng đều là placeholder** — chủ tiệm và bộ phận tài chính quyết định. Không đăng bất kỳ con số nào khi chưa được duyệt.
-> Mùng 1 Tết: Thứ Bảy 06/02/2027. Hạn chót đề xuất: phun môi 20/01/2027; phun mày/mí, xóa xăm, xăm nghệ thuật 24/01/2027.
+> Mùng 1 Tết: Thứ Bảy 06/02/2027. Hạn chót đề xuất: phun môi 20/01/2027; phun mày/mí, xóa xăm 24/01/2027.
 
 ---
 
@@ -22,7 +22,7 @@ Khuyến nghị: **không cộng dồn** các phương án (trừ khi chủ ti�
 
 - **Cơ chế:** khách đặt lịch và [đặt cọc — số tiền: chủ tiệm quyết] trong khoảng 05/12 – 31/12/2026, thời gian làm dịch vụ trước [ngày — chủ tiệm quyết, gợi ý 10/01/2027].
 - **Ưu đãi:** giảm [x%] trên giá niêm yết **hoặc** tặng [bộ chăm sóc sau phun / quà — chủ tiệm quyết].
-- **Dịch vụ áp dụng:** ☐ Phun mày ☐ Phun môi ☐ Phun mí/eyeliner ☐ Xăm nghệ thuật ☐ Xóa xăm (chủ tiệm chọn).
+- **Dịch vụ áp dụng:** ☐ Phun mày ☐ Phun môi ☐ Phun mí/eyeliner ☐ Xóa xăm (chủ tiệm chọn).
 - **Lý do truyền thông:** làm sớm thì màu thường ổn định hơn vào Tết, khách chọn được giờ đẹp.
 - **Điều kiện cần quyết:** chính sách đổi lịch / hoàn cọc khi khách không đến hoặc không đủ điều kiện sức khỏe để làm.
 - **KPI:** số lịch đặt cọc trong tháng 12: [mục tiêu]; tỷ lệ khách đến đúng hẹn: [mục tiêu].

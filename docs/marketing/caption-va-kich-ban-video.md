@@ -116,7 +116,7 @@
 >
 > - Phun môi: trước **20/01/2027**
 > - Phun mày, phun mí/eyeliner: trước **24/01/2027**
-> - Xóa xăm, xăm nghệ thuật: buổi cuối trước Tết **24/01/2027**
+> - Xóa xăm: buổi cuối trước Tết **24/01/2027**
 >
 > Sau 24/01, tiệm nhận tư vấn và đặt lịch khai xuân.
 > Tiệm nghỉ Tết: [ngày] – [ngày], mở lại [ngày].

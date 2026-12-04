@@ -17,7 +17,6 @@ Lượng tìm kiếm chưa được đo; nên kiểm tra bằng Google Keyword P
 | Phun mày | phun mày Huế · phun mày đẹp ở Huế · phun mày tự nhiên Huế · điêu khắc chân mày Huế · phun mày gần đây |
 | Phun môi | phun môi Huế · phun môi đẹp ở Huế · phun môi tự nhiên Huế · phun môi gần đây |
 | Mí / eyeliner | phun mí mắt Huế · phun eyeliner Huế · phun mí mở tròng Huế |
-| Xăm nghệ thuật | xăm nghệ thuật Huế · tiệm xăm Huế · xăm hình nhỏ Huế · xăm mini Huế |
 | Xóa xăm | xóa xăm Huế · xóa hình xăm ở Huế · xóa xăm an toàn Huế · xóa xăm chân mày Huế |
 | Thương hiệu | Phun Xăm Hạnh Nguyễn · Hạnh Nguyễn phun xăm Huế · Master Hạnh Nguyễn |
 
@@ -46,7 +45,7 @@ phun mày có đau không · phun môi bị thâm có phun được không · sa
 - [ ] Tìm trên Google Maps xem tiệm đã có hồ sơ chưa (tránh tạo trùng). Nếu có, chọn “Xác nhận quyền sở hữu”.
 - [ ] Đăng nhập bằng tài khoản Google của tiệm (tài khoản Google cần có để quản lý, kể cả khi tiệm không dùng email để liên hệ khách — chỉ dùng để đăng nhập).
 - [ ] Tên doanh nghiệp: đúng tên trên biển hiệu “Phun Xăm Hạnh Nguyễn”.
-- [ ] Danh mục chính: chọn danh mục gần nhất hiện có (vd “Dịch vụ trang điểm vĩnh viễn” / “Permanent make-up clinic” nếu có, hoặc “Tiệm xăm hình” / “Tattoo shop”). Danh mục phụ: “Tattoo removal service”, “Tattoo shop”, “Beauty salon” — chọn theo danh sách Google hiển thị.
+- [ ] Danh mục chính: chọn danh mục gần nhất hiện có (vd “Dịch vụ trang điểm vĩnh viễn” / “Permanent make-up clinic” nếu có). Danh mục phụ: “Tattoo removal service”, “Beauty salon” — chọn theo danh sách Google hiển thị.
 - [ ] Địa chỉ: 293 Điện Biên Phủ, phường Trường An, TP. Huế (đặt ghim chính xác trên bản đồ).
 - [ ] Số điện thoại: 0903.804.758.
 - [ ] Hoàn tất xác minh theo phương thức Google đưa ra (video, cuộc gọi, tin nhắn… tùy trường hợp).
@@ -54,7 +53,7 @@ phun mày có đau không · phun môi bị thâm có phun được không · sa
 ### 2.2 Tối ưu hồ sơ
 - [ ] Giờ mở cửa thường ngày + **giờ đặc biệt dịp Tết** (cập nhật trước 25/01/2027: ngày nghỉ và ngày mở cửa lại).
 - [ ] Mô tả (tối đa 750 ký tự), gợi ý:
-  > Phun Xăm Hạnh Nguyễn tại 293 Điện Biên Phủ, TP. Huế — phun mày, phun môi, phun mí/eyeliner, xăm nghệ thuật và xóa xăm. Master Hạnh Nguyễn trực tiếp tư vấn dáng mày, màu môi hài hòa với gương mặt, ưu tiên vẻ đẹp tự nhiên. Dụng cụ dùng một lần, khu vực làm việc được vệ sinh trước mỗi lượt khách. Đặt lịch qua điện thoại/Zalo 0903.804.758.
+  > Phun Xăm Hạnh Nguyễn tại 293 Điện Biên Phủ, TP. Huế — phun mày, phun môi, phun mí/eyeliner và xóa xăm. Master Hạnh Nguyễn trực tiếp tư vấn dáng mày, màu môi hài hòa với gương mặt, ưu tiên vẻ đẹp tự nhiên. Dụng cụ dùng một lần, khu vực làm việc được vệ sinh trước mỗi lượt khách. Đặt lịch qua điện thoại/Zalo 0903.804.758.
 - [ ] Mục Dịch vụ: thêm từng dịch vụ với mô tả ngắn (giá: chỉ ghi khi chủ tiệm duyệt; có thể để “Liên hệ”).
 - [ ] Thuộc tính: phương thức thanh toán, chỗ đậu xe, cần đặt lịch hẹn…
 - [ ] Đường dẫn: Facebook Page, website (nếu có); nút liên hệ/đặt lịch dẫn về Zalo hoặc số điện thoại.

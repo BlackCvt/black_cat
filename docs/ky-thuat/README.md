@@ -13,8 +13,7 @@ Bộ tài liệu chuyên môn nội bộ do bộ phận Kỹ thuật soạn, ph�
 | 1 | [danh-muc-dich-vu.md](danh-muc-dich-vu.md) | Danh mục dịch vụ & kỹ thuật con: mô tả, phù hợp với ai, thời gian, quá trình lành, lịch dặm, độ bền | Tư vấn viên, KTV, Master |
 | 2 | [quy-trinh-thuc-hien.md](quy-trinh-thuc-hien.md) | Quy trình chuẩn từng bước cho từng nhóm dịch vụ, liên kết tiêu chuẩn vô khuẩn | KTV, Master |
 | 3 | [tu-van-dang-mau.md](tu-van-dang-mau.md) | Hướng dẫn chọn dáng mày theo khuôn mặt, màu mày, màu môi; bảng tra nhanh | Tư vấn viên, KTV |
-| 4 | [mau-brief-hinh-xam.md](mau-brief-hinh-xam.md) | Mẫu phiếu brief thiết kế hình xăm & quy trình duyệt mẫu | Tư vấn viên, Thợ xăm |
-| 5 | [noi-dung-web-dich-vu.md](noi-dung-web-dich-vu.md) | Nội dung ngắn gọn cho trang Dịch vụ trên website | Bộ phận website/marketing |
+| 4 | [noi-dung-web-dich-vu.md](noi-dung-web-dich-vu.md) | Nội dung ngắn gọn cho trang Dịch vụ trên website | Bộ phận website/marketing |
 
 ## Liên kết với tài liệu khác
 

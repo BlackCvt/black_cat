@@ -9,8 +9,8 @@ Kênh tư vấn: Zalo, Facebook Messenger, điện thoại (tiệm không dùng 
 | # | Tài liệu | Dùng khi |
 |---|---|---|
 | 1 | [Kịch bản tư vấn](kich-ban-tu-van.md) | Khách nhắn/gọi lần đầu: chào hỏi → nhu cầu → sàng lọc chống chỉ định → tư vấn → báo giá → chốt lịch/cọc → xác nhận; các tình huống khó |
-| 2 | [Câu hỏi thường gặp](cau-hoi-thuong-gap.md) | 20 câu trả lời mẫu: đau không, bao lâu lành, giữ bao lâu, kiêng gì, khi nào dặm… |
-| 3 | [Chăm sóc sau dịch vụ](cham-soc-sau-dich-vu.md) | Hướng dẫn chi tiết mày, môi, mí, xăm, xóa xăm; dấu hiệu cần đi khám; bản rút gọn gửi Zalo |
+| 2 | [Câu hỏi thường gặp](cau-hoi-thuong-gap.md) | 19 câu trả lời mẫu: đau không, bao lâu lành, giữ bao lâu, kiêng gì, khi nào dặm… |
+| 3 | [Chăm sóc sau dịch vụ](cham-soc-sau-dich-vu.md) | Hướng dẫn chi tiết mày, môi, mí, xóa xăm; dấu hiệu cần đi khám; bản rút gọn gửi Zalo |
 | 4 | [Lịch nhắc & hỏi thăm](lich-nhac-va-hoi-tham.md) | Nhắc lịch (trước 1 ngày, 2 giờ), hỏi thăm ngày 1/3/7/30, xin đánh giá, xin phép dùng ảnh, khách thân thiết |
 | 5 | [Xử lý khiếu nại](xu-ly-khieu-nai.md) | Quy trình 5 bước, mẫu phản hồi, sổ theo dõi, phân quyền |
 

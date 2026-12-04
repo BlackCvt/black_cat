@@ -9,23 +9,23 @@
 
 ### 1. Phun/xăm có đau không?
 ```
-Dạ trước khi làm bên em ủ tê nên đa số khách chỉ thấy châm chích nhẹ, mức độ tùy cơ địa mỗi người ạ. Trong lúc làm thấy khó chịu chị cứ báo, thợ sẽ dừng và ủ tê thêm. Riêng xăm hình lớn hoặc xóa xăm thường khó chịu hơn một chút, em nói trước để chị chuẩn bị tâm lý ạ.
+Dạ trước khi làm bên em ủ tê nên đa số khách chỉ thấy châm chích nhẹ, mức độ tùy cơ địa mỗi người ạ. Trong lúc làm thấy khó chịu chị cứ báo, thợ sẽ dừng và ủ tê thêm. Riêng xóa xăm thường khó chịu hơn một chút, em nói trước để chị chuẩn bị tâm lý ạ.
 ```
 
 ### 2. Làm mất bao lâu?
 ```
-Dạ thời gian dự kiến: phun mày khoảng [X giờ], phun môi khoảng [X giờ], phun mí khoảng [X giờ] (đã gồm đo vẽ và ủ tê). Xăm hình tùy kích thước, thợ sẽ báo sau khi xem mẫu ạ.
+Dạ thời gian dự kiến: phun mày khoảng [X giờ], phun môi khoảng [X giờ], phun mí khoảng [X giờ] (đã gồm đo vẽ và ủ tê) ạ.
 ```
 **[CHỦ TIỆM ĐIỀN]**
 
 ### 3. Bao lâu thì lành?
 ```
-Dạ thường mày khoảng 5–10 ngày bong xong, môi khoảng 4–7 ngày, mí khoảng 3–7 ngày, xăm hình khoảng 2–4 tuần (bề mặt). Màu ổn định thật sự thường sau khoảng 4–6 tuần. Thời gian có thể khác nhau tùy cơ địa và cách chăm sóc ạ.
+Dạ thường mày khoảng 5–10 ngày bong xong, môi khoảng 4–7 ngày, mí khoảng 3–7 ngày. Màu ổn định thật sự thường sau khoảng 4–6 tuần. Thời gian có thể khác nhau tùy cơ địa và cách chăm sóc ạ.
 ```
 
 ### 4. Giữ được bao lâu?
 ```
-Dạ phun mày, môi, mí thường giữ màu khoảng 1–3 năm rồi phai dần, tùy cơ địa, loại da (da dầu thường phai nhanh hơn), nắng và cách chăm sóc. Em không dám hứa con số cố định ạ. Xăm nghệ thuật là lâu dài nhưng cũng sẽ nhạt dần theo thời gian.
+Dạ phun mày, môi, mí thường giữ màu khoảng 1–3 năm rồi phai dần, tùy cơ địa, loại da (da dầu thường phai nhanh hơn), nắng và cách chăm sóc. Em không dám hứa con số cố định ạ.
 ```
 
 ### 5. Có phải dặm lại không? Khi nào dặm?
@@ -87,29 +87,24 @@ Dạ số buổi phụ thuộc màu mực, độ đậm, độ sâu, thời gian
 ```
 **[CHỦ TIỆM ĐIỀN]** – khoảng cách giữa các buổi và phương pháp xóa tiệm dùng.
 
-### 16. Xăm hình có để lại sẹo không?
-```
-Dạ nếu chăm sóc đúng cách thì đa số không để lại sẹo. Tuy nhiên người có cơ địa sẹo lồi hoặc nếu vùng xăm bị nhiễm trùng, cạy vảy thì có nguy cơ. Chị có cơ địa sẹo lồi thì báo em trước để thợ tư vấn kỹ ạ.
-```
-
-### 17. Có cần đặt cọc không?
+### 16. Có cần đặt cọc không?
 ```
 Dạ [CHÍNH SÁCH CỌC – số tiền, hình thức, đổi/hủy lịch]. 
 ```
 **[CHỦ TIỆM ĐIỀN]**
 
-### 18. Có bảo hành không?
+### 17. Có bảo hành không?
 ```
 Dạ [CHÍNH SÁCH BẢO HÀNH/DẶM]. Để kết quả tốt nhất, chị chăm sóc đúng hướng dẫn và quay lại dặm đúng hẹn giúp em ạ.
 ```
 **[CHỦ TIỆM ĐIỀN]**
 
-### 19. Tiệm ở đâu, làm giờ nào?
+### 18. Tiệm ở đâu, làm giờ nào?
 ```
 Dạ tiệm ở 293 Điện Biên Phủ, phường Trường An, TP. Huế. Giờ làm việc: [GIỜ MỞ CỬA]. Chị nên đặt lịch trước qua Zalo 0903.804.758 để không phải chờ ạ.
 ```
 
-### 20. Ai là người làm trực tiếp?
+### 19. Ai là người làm trực tiếp?
 ```
 Dạ [Master Hạnh Nguyễn trực tiếp làm / thợ chính … làm, Master Hạnh kiểm tra dáng] ạ. Chị xem thêm tác phẩm trên Facebook Page tiệm và Facebook Master Hạnh Nguyễn nha.
 ```

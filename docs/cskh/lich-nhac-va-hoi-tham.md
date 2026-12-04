@@ -53,7 +53,7 @@ Dạ chị [TÊN] ơi, em chưa thấy chị đến, chị có đang trên đư�
 
 ### 3.1. Ngày 1 (tối ngày làm hoặc sáng hôm sau)
 ```
-Dạ chị [TÊN] ơi, em là [TÊN NV] bên Phun Xăm Hạnh Nguyễn ạ. Hôm nay [mày/môi/mí/hình xăm] của chị thế nào rồi ạ? Ngày đầu hơi đậm màu, sưng nhẹ, rịn dịch nhẹ là bình thường. Chị nhớ chăm sóc theo hướng dẫn em gửi nha. Có gì chưa rõ chị nhắn em liền ạ.
+Dạ chị [TÊN] ơi, em là [TÊN NV] bên Phun Xăm Hạnh Nguyễn ạ. Hôm nay [mày/môi/mí/vùng xóa xăm] của chị thế nào rồi ạ? Ngày đầu hơi đậm màu, sưng nhẹ, rịn dịch nhẹ là bình thường. Chị nhớ chăm sóc theo hướng dẫn em gửi nha. Có gì chưa rõ chị nhắn em liền ạ.
 ```
 
 ### 3.2. Ngày 3

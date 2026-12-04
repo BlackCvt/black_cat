@@ -2,7 +2,7 @@
 
 **Phun Xăm Hạnh Nguyễn** – 293 Điện Biên Phủ, phường Trường An, TP. Huế – ĐT/Zalo: 0903.804.758
 
-Dịch vụ: phun mày, phun môi, phun mí/eyeliner, xăm nghệ thuật, xóa xăm.
+Dịch vụ: phun mày, phun môi, phun mí/eyeliner, xóa xăm.
 
 > Nguyên tắc: **An toàn của khách và nhân viên đặt trên doanh thu.** Tiệm không chẩn đoán, không điều trị; trường hợp nghi ngờ về sức khỏe → chuyển bác sĩ. Khẩn cấp → **115**.
 
