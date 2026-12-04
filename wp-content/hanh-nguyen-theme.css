@@ -278,8 +278,7 @@ h2.elementor-headline { font-size: 26px !important; }
 /* ------------------------------------------------------------------ “Vì sao chọn” + câu chuyện: bỏ ảnh agency, chữ căn giữa */
 .elementor-element-54faf362, .elementor-element-54f3f0a,   /* infographic agency */
 .elementor-element-58b97884,                              /* ảnh bàn sách agency */
-.elementor-element-30f74e93,                              /* ảnh HELLO agency */
-.elementor-element-1e178043 { display: none !important; }  /* icon cột sóng */
+.elementor-element-30f74e93 { display: none !important; }  /* ảnh HELLO agency */
 .elementor-element-68e57a99, .elementor-element-f55c877, .elementor-element-6c69b175, .elementor-element-61fd6817 { width: 100% !important; }
 .elementor-element-68e57a99 > .elementor-widget-wrap, .elementor-element-f55c877 > .elementor-widget-wrap,
 .elementor-element-6c69b175 > .elementor-widget-wrap, .elementor-element-61fd6817 > .elementor-widget-wrap {
@@ -325,11 +324,6 @@ h2.elementor-headline { font-size: 26px !important; }
 .elementor-element-7c567906 .elementor-icon svg { fill: var(--hn-accent-ink) !important; }
 .elementor-element-7c567906 .elementor-icon-box-title { font-size: 19px !important; }
 .elementor-element-7c567906 .elementor-widget-icon .elementor-icon { border: 0 !important; background: none !important; }
-/* thẻ xóa xăm */
-.elementor-element-37df9329 > .elementor-widget-wrap {
-	background: var(--hn-surface) !important; border: 1px solid var(--hn-line) !important; border-radius: var(--hn-radius); box-shadow: var(--hn-shadow); padding: 26px 22px !important;
-}
-.elementor-element-31e05510 img { border-radius: var(--hn-radius); width: 100%; object-fit: cover; }
 
 /* ------------------------------------------------------------------ cam kết (trang Giới thiệu) */
 .elementor-testimonial-wrapper { text-align: center !important; }
@@ -494,7 +488,8 @@ h2.elementor-headline { font-size: 26px !important; }
 	.elementor-element-67b21bd2 { display: block; }
 	.page-content .elementor-widget-button .elementor-button, .page-content .elementor-widget-button .elementor-button-wrapper { width: auto; }
 	/* lưới 2 cột */
-	.elementor-element-7f6c6b9 .elementor-column, .elementor-element-da1e412 .elementor-column,
+	.elementor-element-7f6c6b9 .elementor-column { width: 33.333% !important; }   /* 3 thẻ dịch vụ nổi bật */
+	.elementor-element-da1e412 .elementor-column,
 	.elementor-element-3215f36d .elementor-inner-column, .elementor-element-5563590e .elementor-inner-column { width: 50% !important; }
 	.elementor-element-4467a5d9 .elementor-inner-section .elementor-container > .elementor-column { width: 50% !important; }
 	.elementor-element-69a351ff .elementor-column { width: 50% !important; }
@@ -513,11 +508,11 @@ h2.elementor-headline { font-size: 26px !important; }
 	.elementor-heading-title.elementor-size-xl, h2.elementor-headline { font-size: 36px !important; }
 	.elementor-element-7d749e4e .elementor-heading-title { font-size: 22px !important; }
 	/* lưới 4 cột cho thẻ dịch vụ/giá trị, 3 cột cho thông tin liên hệ, 4 cột footer */
-	.elementor-element-7f6c6b9 .elementor-column, .elementor-element-da1e412 .elementor-column,
+	.elementor-element-7f6c6b9 .elementor-column { width: 33.333% !important; }
+	.elementor-element-da1e412 .elementor-column,
 	.elementor-element-3215f36d .elementor-inner-column { width: 25% !important; }
 	.elementor-element-5563590e .elementor-inner-column { width: 33.333% !important; }
 	.elementor-element-69a351ff .elementor-column { width: 25% !important; }
-	.elementor-element-31e05510 img { height: 100%; }
 	/* nút nổi gọn ở góc phải */
 	.hn-contact-bar {
 		left: auto; right: 24px; bottom: 24px; padding: 0;
