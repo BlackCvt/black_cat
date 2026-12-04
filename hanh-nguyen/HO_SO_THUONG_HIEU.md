@@ -30,19 +30,25 @@
 - Chưa có kênh TikTok hoạt động.
 
 ## 5. Nhận diện & liên hệ (đã có)
-- **Tên thương hiệu:** HANH NGUYEN BROWS – Phun xăm thẩm mỹ
-- **Logo:** monogram "HN" màu vàng gold trên nền hồng phấn (file trong `assets/`)
+- **Tên thương hiệu:** HANH NGUYEN BROWS
+- **Slogan:** NGHỆ THUẬT CHÂN MÀY THẾ HỆ MỚI
+- **Logo:** monogram "HN" vàng gold + slogan (`assets/logo-slogan.png`, nền trong suốt; chữ slogan màu đen nên chỉ đặt trên nền sáng)
 - **Màu thương hiệu:** hồng phấn `#fff1f8`, vàng gold `#c9a45c`, đỏ đô `#6e1a1d`
-- **Hotline đặt lịch:** 0909.789.992
-- **Zalo chăm sóc khách hàng:** 0903.804.758
+- **Địa chỉ:** 293 Điện Biên Phủ, phường Trường An, TP. Huế
+- **Hotline / Zalo:** 0903.804.758
 - **Facebook:** Mày đẹp Jamie - Hanh Nguyen – https://www.facebook.com/share/1HKXoz66um/
+- Tên cũ trên ảnh: "JAMIE Hanhnguyen – Semi-permanent"
 
-## 5b. Thông tin còn cần bổ sung
-- Địa chỉ tiệm ở Huế: `[CẦN BỔ SUNG]`
-- Kênh TikTok (chưa tạo): `[CẦN BỔ SUNG]`
-- Bảng giá dịch vụ, học phí khóa học / workshop: `[CẦN BỔ SUNG]`
-- Ảnh chân dung, ảnh trước/sau thật của khách (đã xin phép): `[CẦN BỔ SUNG]`
-- App đang viết: tên, chức năng, công nghệ: `[CẦN BỔ SUNG]`
+## 5b. Ảnh tác phẩm đã dùng trên web (`assets/`)
+Chỉ dùng ảnh có logo / số điện thoại của tiệm: Hairstroke (mày gốc → sau làm), phun mày shading,
+phun mày shading + môi (ngay sau làm → sau 2 tuần), phun môi khử thâm sau bong.
+**Không dùng** ảnh có watermark của cơ sở khác hoặc ảnh không rõ nguồn.
+
+## 5c. Thông tin còn cần bổ sung
+- Kênh TikTok (chưa tạo)
+- Bảng giá dịch vụ, học phí khóa học / workshop
+- Ảnh chân dung Master Hạnh
+- App đang viết: tên, chức năng, công nghệ
 
 ## 6. Lưu ý khi viết quảng cáo
 Quy định quảng cáo dịch vụ thẩm mỹ ở Việt Nam và chính sách của TikTok/Facebook hạn chế các cam kết tuyệt đối.
