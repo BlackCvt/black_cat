@@ -3,13 +3,14 @@
 const cv = document.getElementById("cv"), ctx = cv.getContext("2d");
 const STYLES = { "Hairstroke 0.16":"hair", "Phun shading":"shade", "Kết hợp sợi + shading":"combo" };
 // a: vị trí đỉnh (0-1), r: độ nhô đỉnh, drop: đuôi hạ so với đỉnh, k: độ cong đuôi, th: độ dày
-const SHAPES = {
+const BUILTIN = {
   "Ngang Hàn Quốc":   { a:.72, r:.025, drop:.05, k:2.2, th:.17 },
   "Cong nhẹ tự nhiên":{ a:.66, r:.075, drop:.11, k:1.6, th:.15 },
   "Lượn sắc sảo":     { a:.68, r:.13,  drop:.16, k:1.15, th:.14 },
   "Vòng cung mềm":    { a:.52, r:.10,  drop:.13, k:1.9, th:.14 }
 };
-const COLORS = { "Nâu tây":"#7a5236", "Nâu socola":"#553627", "Xám khói":"#57514d", "Nâu đen":"#33261f" };
+let SHAPES = { ...BUILTIN };
+let COLORS = { "Nâu tây":"#7a5236", "Nâu socola":"#553627", "Xám khói":"#57514d", "Nâu đen":"#33261f" };
 const SAMPLE = { src:"assets/hairstroke-truoc.jpg", cx:444, cy:419, gap:57, len:176, roll:-3.2, zoom:1.45, thick:1, dark:.85 };
 const st = { style:"Hairstroke 0.16", shape:"Cong nhẹ tự nhiên", color:"Nâu socola", showBrow:true, ...SAMPLE };
 const img = new Image();
@@ -24,7 +25,41 @@ function view(){
   const x=Math.min(Math.max(st.cx-vw/2,0),Math.max(W-vw,0)), y=Math.min(Math.max(st.cy+st.len*.12-vh/2,0),Math.max(H-vh,0));
   return { x, y, s:cv.width/vw };
 }
+/* Dáng mày bằng ảnh PNG (tải lên từ trang quản trị) */
+function tinted(sh){
+  const col=COLORS[st.color]||"#553627";
+  if(!sh.to_mau) return sh.img;
+  sh.cache=sh.cache||{};
+  if(sh.cache[col]) return sh.cache[col];
+  const im=sh.img, k=Math.min(1,900/im.naturalWidth), w=Math.max(1,Math.round(im.naturalWidth*k)), h=Math.max(1,Math.round(im.naturalHeight*k));
+  const c=document.createElement("canvas"); c.width=w; c.height=h; const x=c.getContext("2d");
+  x.drawImage(im,0,0,w,h);
+  try{
+    const d=x.getImageData(0,0,w,h), p=d.data, n=parseInt(col.slice(1),16), cr=n>>16, cg=n>>8&255, cb=n&255;
+    let max=0; const m=new Float32Array(w*h);
+    for(let i=0;i<m.length;i++){ const j=i*4, lum=(.299*p[j]+.587*p[j+1]+.114*p[j+2])/255; m[i]=(p[j+3]/255)*(1-lum); if(m[i]>max) max=m[i]; }
+    const s=max>0?1/max:1;
+    for(let i=0;i<m.length;i++){ const j=i*4; p[j]=cr; p[j+1]=cg; p[j+2]=cb; p[j+3]=Math.min(255,m[i]*s*255); }
+    x.putImageData(d,0,0);
+  }catch(_){ return sh.img; }
+  return (sh.cache[col]=c);
+}
+function pngBrow(side, v){
+  const sh=SHAPES[st.shape], im=sh.img;
+  if(!im || !im.naturalWidth) return;
+  if(sh.doi && side<0) return;
+  const src=tinted(sh), rad=st.roll*Math.PI/180, ratio=im.naturalHeight/im.naturalWidth;
+  ctx.save(); ctx.globalCompositeOperation="multiply";
+  const paint=a=>{ ctx.globalAlpha=a;
+    if(sh.doi){ const W=(2*st.gap+2*st.len)*v.s, H=W*ratio*st.thick; ctx.drawImage(src,-W/2,-H/2,W,H); }
+    else { const L=st.len*v.s, H=L*ratio*st.thick; ctx.drawImage(src,0,-H/2,L,H); } };
+  if(sh.doi){ ctx.translate((st.cx-v.x)*v.s,(st.cy-v.y)*v.s); ctx.rotate(rad); }
+  else { ctx.translate((st.cx-v.x+side*st.gap*Math.cos(rad))*v.s,(st.cy-v.y+side*st.gap*Math.sin(rad))*v.s); ctx.rotate(rad); ctx.scale(side,1); }
+  paint(Math.min(1,st.dark)); if(st.dark>1) paint(st.dark-1);
+  ctx.restore();
+}
 function brow(side, v, R){
+  if(SHAPES[st.shape].png) return pngBrow(side,v);
   const sh=SHAPES[st.shape], L=st.len*v.s, T=L*sh.th*st.thick, rad=st.roll*Math.PI/180;
   const hx=(st.cx-v.x+side*st.gap*Math.cos(rad))*v.s, hy=(st.cy-v.y+side*st.gap*Math.sin(rad))*v.s;
   const cy=x=> x<=sh.a ? -sh.r*(1-Math.pow(1-x/sh.a,2)) : -sh.r+(sh.r+sh.drop)*Math.pow((x-sh.a)/(1-sh.a),sh.k);
@@ -71,9 +106,10 @@ function draw(){
   if(st.showBrow){ const R=rng(42); brow(-1,v,R); brow(1,v,R); }
   document.getElementById("pickText").innerHTML=`Bạn đang chọn: <b>${st.style}</b> · dáng <b>${st.shape}</b> · màu <b>${st.color}</b>`;
   document.querySelectorAll(".studio .chips .chip").forEach(c=>c.setAttribute("aria-pressed", st[c.dataset.k]===c.dataset.v));
+  const sc=document.getElementById("styles").closest(".ctrl"); if(sc) sc.style.opacity=SHAPES[st.shape].png?.45:1;
 }
 function chips(id,key,items,dot){
-  const box=document.getElementById(id);
+  const box=document.getElementById(id); box.innerHTML="";
   Object.keys(items).forEach(k=>{
     const b=document.createElement("button"); b.type="button"; b.className="chip"; b.dataset.k=key; b.dataset.v=k;
     b.innerHTML=(dot?`<span class="dot" style="background:${items[k]}"></span>`:"")+k;
@@ -143,4 +179,21 @@ document.getElementById("sendPick").onclick=async()=>{
   window.open(HN.zaloUrl(),"_blank","noopener");
 };
 load(SAMPLE.src,SAMPLE);
+
+/* Đọc dáng mày & màu chị Hạnh cài trong trang quản trị */
+fetch("content/dang-may.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(d=>{
+  if(!d) return;
+  const shapes = d.giu_dang_co_san===false ? {} : { ...BUILTIN };
+  (d.dang||[]).forEach(x=>{
+    if(!x || !x.ten || !x.anh) return;
+    const im=new Image(); im.onload=()=>draw(); im.src=HN.src(x.anh);
+    shapes[x.ten]={ png:true, img:im, doi:x.kieu==="ca_doi", to_mau:x.to_mau!==false };
+  });
+  if(Object.keys(shapes).length) SHAPES=shapes;
+  const cols={}; (d.mau||[]).forEach(m=>{ if(m && m.ten && /^#[0-9a-f]{6}$/i.test(m.ma_mau||"")) cols[m.ten]=m.ma_mau; });
+  if(Object.keys(cols).length) COLORS=cols;
+  if(!SHAPES[st.shape] || (d.dang_mac_dinh && SHAPES[d.dang_mac_dinh])) st.shape = SHAPES[d.dang_mac_dinh] ? d.dang_mac_dinh : Object.keys(SHAPES)[0];
+  if(!COLORS[st.color]) st.color=Object.keys(COLORS)[0];
+  chips("shapes","shape",SHAPES); chips("colors","color",COLORS,true); draw();
+}).catch(()=>{});
 }

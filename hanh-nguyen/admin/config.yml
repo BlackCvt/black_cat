@@ -66,6 +66,44 @@ collections:
                   - { name: nhan, label: Nhãn nổi bật, widget: string, required: false, hint: "Ví dụ: Bán chạy, Mới" }
                   - { name: ghi_chu_gia, label: Dòng chú thích dưới giá, widget: string, required: false }
 
+      # ---------------------------------------------------------------- DÁNG MÀY (MÔ PHỎNG)
+      - name: dang-may
+        label: "✏️ Dáng chân mày & màu (bộ thử dáng)"
+        file: hanh-nguyen/content/dang-may.json
+        format: json
+        fields:
+          - name: dang
+            label: Dáng mày bằng ảnh PNG
+            label_singular: dáng mày
+            widget: list
+            required: false
+            summary: "{{fields.ten}}"
+            hint: "Mỗi dáng là 1 ảnh. Nên dùng PNG nền trong suốt (nền trắng cũng được). Cắt sát mép chân mày, không chừa khoảng trống."
+            fields:
+              - { name: ten, label: Tên dáng, widget: string, hint: "Ví dụ: Mày ngang Hàn Quốc" }
+              - name: anh
+                label: Ảnh dáng mày
+                widget: image
+                hint: "Một bên: ảnh 1 chân mày, ĐẦU MÀY BÊN TRÁI ảnh, đuôi mày bên phải. Web tự lật để làm bên còn lại. Cả đôi: ảnh có đủ 2 chân mày."
+              - name: kieu
+                label: Ảnh này là
+                widget: select
+                default: mot_ben
+                options:
+                  - { label: "Một bên (web tự lật thành 2 bên)", value: mot_ben }
+                  - { label: "Cả đôi chân mày", value: ca_doi }
+              - { name: to_mau, label: Tô theo màu khách chọn, widget: boolean, default: true, hint: "Bật: dáng đổi màu theo nút màu sắc. Tắt: giữ nguyên màu gốc của ảnh." }
+          - { name: giu_dang_co_san, label: "Giữ 4 dáng vẽ sẵn (Ngang Hàn Quốc, Cong nhẹ tự nhiên, Lượn sắc sảo, Vòng cung mềm)", widget: boolean, default: true, hint: "Tắt để chỉ hiện các dáng PNG của chị." }
+          - { name: dang_mac_dinh, label: Dáng chọn sẵn khi mở trang, widget: string, required: false, hint: "Ghi đúng tên một dáng. Để trống = dáng đầu tiên." }
+          - name: mau
+            label: Màu sắc
+            label_singular: màu
+            widget: list
+            summary: "{{fields.ten}}"
+            fields:
+              - { name: ten, label: Tên màu, widget: string }
+              - { name: ma_mau, label: Màu, widget: color }
+
       # ---------------------------------------------------------------- ẢNH TÁC PHẨM
       - name: tac-pham
         label: "📸 Ảnh tác phẩm (trước & sau)"

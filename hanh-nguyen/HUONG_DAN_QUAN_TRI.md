@@ -33,11 +33,12 @@ Phần này Claude làm, chị chỉ cần đồng ý.
 
 ## B. Công việc hằng ngày
 
-Sau khi đăng nhập, chị chọn **Nội dung trang web**. Trong đó có 5 mục:
+Sau khi đăng nhập, chị chọn **Nội dung trang web**. Trong đó có 6 mục:
 
 | Mục | Dùng để |
 |---|---|
 | 💰 **Bảng giá & ưu đãi** | Đổi giá, thêm hoặc bớt dịch vụ, đổi tên và hạn chương trình ưu đãi |
+| ✏️ **Dáng chân mày & màu** | Thay dáng mày bằng ảnh PNG của chị, thêm/bớt màu trong bộ thử dáng |
 | 📸 **Ảnh tác phẩm** | Thêm, thay, xóa ảnh trước/sau; kéo thả để đổi thứ tự |
 | 📝 **Bài viết** | Viết bài mới, sửa bài, ẩn bài |
 | ⚙️ **Thông tin liên hệ** | Số điện thoại, Zalo, Facebook, TikTok, địa chỉ, logo |
@@ -76,6 +77,20 @@ Sau khi đăng nhập, chị chọn **Nội dung trang web**. Trong đó có 5 m
 4. Bỏ tích **Hiện trên web** nếu muốn lưu nháp, chưa đăng.
 5. Bấm **Save**.
 
+### Thay dáng chân mày trong bộ "Thử dáng mày"
+1. **Chuẩn bị ảnh dáng mày** (vẽ trên app hoặc chụp mẫu khuôn):
+   - Nên là **PNG nền trong suốt**. Nền trắng cũng được.
+   - **Cắt sát mép** chân mày, không chừa khoảng trống xung quanh.
+   - Loại **một bên**: chỉ 1 chân mày, **đầu mày nằm bên trái ảnh**, đuôi mày bên phải. Web tự lật để làm bên còn lại.
+   - Loại **cả đôi**: ảnh có đủ 2 chân mày.
+2. Mở **✏️ Dáng chân mày & màu**, ở mục **Dáng mày bằng ảnh PNG** bấm **Add**.
+3. Ghi **Tên dáng**, chọn **Ảnh dáng mày**, chọn **Một bên** hoặc **Cả đôi**.
+4. **Tô theo màu khách chọn**: bật thì dáng đổi màu theo nút màu sắc; tắt thì giữ nguyên màu của ảnh.
+5. Muốn **chỉ hiện dáng của chị**: tắt ô **Giữ 4 dáng vẽ sẵn**.
+6. Bấm **Save**, chờ 1–2 phút rồi mở phần **Thử dáng mày** trên web để xem. Khách vẫn kéo, chỉnh độ dài, độ dày, nghiêng như bình thường.
+
+Ở mục **Màu sắc** chị cũng thêm/bớt/đổi màu được (bấm ô màu để chọn).
+
 ### Thay ảnh chân dung, logo, chữ trên trang chủ
 - **Ảnh chân dung**: **🏠 Các mục trang chủ → Về Master → Ảnh chân dung**
 - **Logo**: **⚙️ Thông tin liên hệ & thương hiệu**
@@ -86,4 +101,4 @@ Sau khi đăng nhập, chị chọn **Nội dung trang web**. Trong đó có 5 m
 
 - **Mỗi lần Lưu đều được ghi lại lịch sử.** Lỡ sửa sai cũng có thể khôi phục, chị nhắn Claude là được.
 - **Sửa xong mà chưa thấy thay đổi?** Chờ 1–2 phút, rồi tải lại trang (kéo xuống trên điện thoại, hoặc Ctrl+F5 trên máy tính).
-- **Bộ mô phỏng dáng mày** (kiểu dáng, màu sắc) nằm trong mã lập trình. Muốn thêm dáng hoặc màu mới thì nhắn Claude.
+- **Bộ mô phỏng dáng mày**: dáng bằng ảnh và màu chị tự sửa được. Cách vẽ sợi/shading của 4 dáng có sẵn nằm trong mã lập trình, muốn chỉnh thì nhắn Claude.

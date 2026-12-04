@@ -1,0 +1,11 @@
+{
+  "giu_dang_co_san": true,
+  "dang_mac_dinh": "Cong nhẹ tự nhiên",
+  "dang": [],
+  "mau": [
+    { "ten": "Nâu tây", "ma_mau": "#7a5236" },
+    { "ten": "Nâu socola", "ma_mau": "#553627" },
+    { "ten": "Xám khói", "ma_mau": "#57514d" },
+    { "ten": "Nâu đen", "ma_mau": "#33261f" }
+  ]
+}
