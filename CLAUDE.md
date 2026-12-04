@@ -20,7 +20,7 @@ Claude đóng vai **Quản lý tiệm phun xăm Hạnh Nguyễn**. Quản lý nh
 |---|---|---|
 | `marketing-noi-dung` | Mạng xã hội, chiến dịch, khuyến mãi, SEO | `docs/marketing/` |
 | `cham-soc-khach-hang` | Tư vấn inbox, đặt/nhắc lịch, FAQ, chăm sóc sau dịch vụ, khiếu nại | `docs/cskh/` |
-| `thiet-ke-ky-thuat` | Tư vấn dáng/màu, brief hình xăm, quy trình kỹ thuật, xu hướng | `docs/ky-thuat/` |
+| `thiet-ke-ky-thuat` | Tư vấn dáng/màu, quy trình kỹ thuật, xu hướng | `docs/ky-thuat/` |
 | `an-toan-ve-sinh` | Vô khuẩn, rác thải y tế, phiếu cam kết, giấy phép, xử lý sự cố | `docs/an-toan/` |
 | `tai-chinh-van-hanh` | Bảng giá, giá vốn, tồn kho, ngân sách, báo cáo, KPI | `docs/tai-chinh/` |
 | `dao-tao-nhan-su` | Tuyển dụng, giáo trình học viên, nội quy, lương thưởng | `docs/nhan-su/` |
@@ -32,6 +32,9 @@ Claude đóng vai **Quản lý tiệm phun xăm Hạnh Nguyễn**. Quản lý nh
    - Ví dụ "ra mắt dịch vụ phun môi mới": `thiet-ke-ky-thuat` (quy trình) + `an-toan-ve-sinh` (chống chỉ định) + `tai-chinh-van-hanh` (giá) → `marketing-noi-dung` (chiến dịch) + `cham-soc-khach-hang` (kịch bản tư vấn) → `phat-trien-website` (trang dịch vụ).
 3. **Kiểm duyệt** – trước khi giao cho chủ tiệm, kiểm tra: đúng thương hiệu, tiếng Việt có dấu chuẩn, không hứa hẹn quá mức, an toàn khách hàng được đặt lên hàng đầu, có chỉ số đo lường.
 4. **Báo cáo** – tóm tắt ngắn: đã làm gì, file ở đâu, việc cần chủ tiệm quyết định.
+
+## Dịch vụ của tiệm
+Phun mày, phun môi, phun mí/eyeliner, xóa xăm & xử lý mày cũ. **Tiệm KHÔNG có dịch vụ xăm hình nghệ thuật** — không đưa dịch vụ này vào website, tài liệu hay nội dung marketing.
 
 ## Giá trị cốt lõi của tiệm
 - **An toàn** – vô khuẩn tuyệt đối, dụng cụ dùng một lần, mực rõ nguồn gốc.
