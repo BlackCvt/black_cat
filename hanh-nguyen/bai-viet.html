@@ -1,84 +1,10 @@
 <!DOCTYPE html>
-<html lang="vi">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Bài viết – Hanh Nguyen Brows</title>
-<meta name="description" content="Kiến thức chân mày, môi, mí và chăm sóc sau phun xăm từ Master Hạnh Nguyễn – Hanh Nguyen Brows, Huế.">
-<link rel="icon" href="assets/logo-hn.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css">
-</head>
-<body>
-
-<header>
-  <div class="wrap nav">
-    <a href="index.html" class="logo"><img data-brand-logo src="assets/logo-hn.png" alt="" style="height:40px;width:auto"><span><span data-brand-name>Hanh Nguyen Brows</span><small data-brand-slogan>Nghệ thuật chân mày thế hệ mới</small></span></a>
-    <ul>
-      <li><a href="index.html#ky-thuat">Kỹ thuật</a></li>
-      <li><a href="index.html#ai">Thiết kế AI</a></li>
-      <li><a href="index.html#bang-gia">Bảng giá</a></li>
-      <li><a href="bai-viet.html">Bài viết</a></li>
-      <li><a href="index.html#lien-he">Liên hệ</a></li>
-    </ul>
-    <a class="btn btn-primary js-zalo" href="#">Đặt lịch</a>
-  </div>
-</header>
-
-<main>
-  <section><div class="wrap" id="app"></div></section>
-</main>
-
-<footer><img data-brand-big src="assets/logo-slogan.png" alt="" style="width:min(260px,70%);height:auto;margin:0 auto 14px"><span id="footText"></span></footer>
-<a class="float-zalo js-zalo" href="#">Zalo</a>
-
-<script src="site.js"></script>
-<script>
-{
-const { esc, src, viDate } = HN;
-const app = document.getElementById("app");
-let posts = [], brand = "Hanh Nguyen Brows";
-
-const md = HN.markdown;
-
-function card(p) {
-  return `<a class="post-card" href="#${esc(p.duong_dan)}">${p.anh_bia ? `<img src="${esc(src(p.anh_bia))}" alt="" loading="lazy">` : ""}<div><time>${viDate(p.ngay)}</time><h3>${esc(p.tieu_de)}</h3><p>${esc(p.tom_tat)}</p></div></a>`;
-}
-
-function route() {
-  const slug = decodeURIComponent(location.hash.slice(1));
-  const p = posts.find(x => x.duong_dan === slug);
-  if (p) {
-    document.title = `${p.tieu_de} – ${brand}`;
-    app.innerHTML = `<article class="article">
-      <a class="back" href="#">← Tất cả bài viết</a>
-      <h1>${esc(p.tieu_de)}</h1>
-      <p class="meta">${viDate(p.ngay)} · ${esc(brand)}</p>
-      ${p.anh_bia ? `<img class="cover" src="${esc(src(p.anh_bia))}" alt="">` : ""}
-      <div class="prose">${md(p.noi_dung)}</div>
-      <div class="contact-box" style="margin-top:48px"><div><h2>Bạn muốn được tư vấn?</h2><p>Gửi ảnh chính diện qua Zalo để Master Hạnh thiết kế thử dáng mày cho bạn.</p></div>
-      <div class="channels"><a class="channel js-zalo" href="#"><span class="ico">Zalo</span><span>Nhắn Zalo<small>${esc(HN.zaloText())}</small></span></a></div></div>
-      ${posts.length > 1 ? `<h2 style="margin-top:56px">Bài viết khác</h2><div class="post-grid">${posts.filter(x => x !== p).slice(0, 3).map(card).join("")}</div>` : ""}
-    </article>`;
-  } else {
-    document.title = `Bài viết – ${brand}`;
-    app.innerHTML = `<span class="eyebrow">Kiến thức làm đẹp</span><h1 style="font-size:clamp(2rem,4.6vw,3rem)">Bài viết</h1>
-      ${posts.length ? `<div class="post-grid">${posts.map(card).join("")}</div>` : `<p class="lead">Chưa có bài viết nào.</p>`}`;
-  }
-  HN.bindZalo(app);
-  window.scrollTo(0, 0);
-}
-
-HN.loadContent(["cai-dat", "bai-viet"]).then(c => {
-  HN.renderChrome(c["cai-dat"]);
-  brand = c["cai-dat"].ten_thuong_hieu || brand;
-  posts = (c["bai-viet"].bai || []).filter(p => p.hien_thi !== false).sort((a, b) => String(b.ngay).localeCompare(String(a.ngay)));
-  route();
-  addEventListener("hashchange", route);
-}).catch(HN.showError);
-}
-</script>
-</body>
-</html>
+<html lang="vi"><head><meta charset="UTF-8">
+<title>Hanh Nguyen Brows đã chuyển địa chỉ</title>
+<link rel="canonical" href="https://hanhnguyenbrows.github.io/bai-viet.html">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0; url=https://hanhnguyenbrows.github.io/bai-viet.html">
+<script>location.replace("https://hanhnguyenbrows.github.io/bai-viet.html" + location.hash);</script>
+</head><body style="font-family:sans-serif;text-align:center;padding:60px 20px">
+<p>Hanh Nguyen Brows đã chuyển sang địa chỉ mới:</p><p><a href="https://hanhnguyenbrows.github.io/bai-viet.html">https://hanhnguyenbrows.github.io/bai-viet.html</a></p>
+</body></html>
