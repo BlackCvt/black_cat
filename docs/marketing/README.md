@@ -13,6 +13,7 @@
 | 3 | [caption-va-kich-ban-video.md](caption-va-kich-ban-video.md) | 10 caption mẫu (C1–C10) và 5 kịch bản video ngắn (V1–V5) |
 | 4 | [chuong-trinh-uu-dai-tet.md](chuong-trinh-uu-dai-tet.md) | Phương án ưu đãi PA-A/B/C (+ PA-D tùy chọn), mức giảm dạng placeholder, bảng quyết định |
 | 5 | [seo-dia-phuong.md](seo-dia-phuong.md) | Từ khóa SEO Huế, checklist Google Business Profile, cách xin và trả lời đánh giá |
+| 6 | [ket-noi-ung-dung.md](ket-noi-ung-dung.md) | Hướng dẫn kết nối ứng dụng trên điện thoại: sơ đồ kết nối, thứ tự làm theo tuần, Meta Business Suite, Zalo OA, TikTok, Google Business Profile, website, bảo mật 2 lớp, đo lường hằng tuần, checklist |
 
 ## Hạn chót đặt lịch đề xuất (Master xác nhận)
 - Phun môi: **20/01/2027**
