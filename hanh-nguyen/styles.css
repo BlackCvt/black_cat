@@ -236,3 +236,10 @@
   @media(max-width:520px){.logo small{display:none}.logo{font-size:1rem}}
   .hero-promo{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px;background:#fff;border:1.5px solid var(--maroon);color:var(--maroon);border-radius:999px;padding:.45em .6em .45em 1em;font-size:.88rem;font-weight:600;margin-bottom:18px}
   .hero-promo span{background:var(--maroon);color:#fff;border-radius:999px;padding:.2em .8em;font-size:.8rem}
+
+  @media(min-width:901px){
+    .ai-solo>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:64px;align-items:start}
+    .ai-solo>div>*{grid-column:1}
+    .ai-solo .steps{grid-column:2;grid-row:1 / span 5;margin-top:0}
+    .ai-solo .btn{justify-self:start}
+  }

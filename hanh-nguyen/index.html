@@ -20,7 +20,7 @@
     <a href="index.html" class="logo"><img data-brand-logo src="assets/logo-hn.png" alt="" style="height:40px;width:auto"><span><span data-brand-name>Hanh Nguyen Brows</span><small data-brand-slogan>Nghệ thuật chân mày thế hệ mới</small></span></a>
     <ul>
       <li><a href="#ky-thuat">Kỹ thuật</a></li>
-      <li><a href="#ai">Thử dáng mày</a></li>
+      <li><a href="#ai">Thiết kế AI</a></li>
       <li><a href="#bang-gia">Bảng giá</a></li>
       <li><a href="#master">Về Master Hạnh</a></li>
       <li><a href="bai-viet.html">Bài viết</a></li>
@@ -65,36 +65,7 @@
 </section>
 
 <section id="ai" class="ai">
-  <div class="wrap ai-grid">
-    <div class="studio">
-      <div class="stage" id="stage">
-        <canvas id="cv" width="960" height="720" aria-label="Mô phỏng dáng chân mày trên ảnh gương mặt"></canvas>
-        <span class="stage-tag" id="stageTag">Ảnh mẫu</span>
-        <span class="drag-hint" id="dragHint">Kéo trên ảnh để di chuyển chân mày</span>
-      </div>
-      <div class="stage-actions">
-        <button type="button" class="chip" id="holdBtn">👁 Giữ để xem mày gốc</button>
-        <label class="chip upload">📷 Thử trên ảnh của bạn<input type="file" id="file" accept="image/*" hidden></label>
-        <button type="button" class="chip" id="sampleBtn" hidden>↺ Dùng ảnh mẫu</button>
-      </div>
-      <p class="note" id="privacyNote" hidden>Ảnh của bạn chỉ hiển thị trên máy bạn, không được gửi đi đâu. Chụp chính diện, đủ sáng, không trang điểm vùng mày cho kết quả rõ nhất.</p>
-
-      <div class="ctrl"><label>Kỹ thuật</label><div class="chips" id="styles"></div></div>
-      <div class="ctrl"><label>Dáng chân mày</label><div class="chips" id="shapes"></div></div>
-      <div class="ctrl"><label>Màu sắc</label><div class="chips" id="colors"></div></div>
-
-      <details class="adjust" id="adjust">
-        <summary>Căn chỉnh cho vừa gương mặt</summary>
-        <div class="sliders" id="sliders"></div>
-      </details>
-
-      <div class="pick">
-        <p id="pickText"></p>
-        <button type="button" class="btn btn-primary" id="sendPick">Gửi dáng này cho Master qua Zalo</button>
-        <p class="note" id="copyNote" aria-live="polite"></p>
-      </div>
-      <p class="note">Đây là mô phỏng tham khảo để bạn hình dung dáng và màu. Bản thiết kế bằng AI tại tiệm được dựng trên số đo gương mặt thật nên chính xác hơn.</p>
-    </div>
+  <div class="wrap ai-solo">
     <div>
       <span class="eyebrow" id="aiEyebrow"></span>
       <h2 id="aiTitle"></h2>
@@ -284,6 +255,5 @@ function renderPrices(bg) {
 HN.loadContent(["cai-dat", "trang-chu", "bang-gia", "tac-pham", "bai-viet"]).then(render).catch(HN.showError);
 }
 </script>
-<script src="mo-phong.js"></script>
 </body>
 </html>
