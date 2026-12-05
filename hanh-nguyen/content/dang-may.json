@@ -1,11 +1,42 @@
 {
-  "giu_dang_co_san": true,
-  "dang_mac_dinh": "Cong nhẹ tự nhiên",
-  "dang": [],
+  "giu_dang_co_san": false,
+  "dang_mac_dinh": "Cong tự nhiên",
+  "dang": [
+    {
+      "ten": "Cong tự nhiên",
+      "anh": "/assets/uploads/dang-may-1.png",
+      "kieu": "mot_ben",
+      "to_mau": true
+    },
+    {
+      "ten": "Lượn sắc sảo",
+      "anh": "/assets/uploads/dang-may-2.png",
+      "kieu": "mot_ben",
+      "to_mau": true
+    },
+    {
+      "ten": "Ngang mềm mại",
+      "anh": "/assets/uploads/dang-may-3.png",
+      "kieu": "mot_ben",
+      "to_mau": true
+    }
+  ],
   "mau": [
-    { "ten": "Nâu tây", "ma_mau": "#7a5236" },
-    { "ten": "Nâu socola", "ma_mau": "#553627" },
-    { "ten": "Xám khói", "ma_mau": "#57514d" },
-    { "ten": "Nâu đen", "ma_mau": "#33261f" }
+    {
+      "ten": "Nâu tây",
+      "ma_mau": "#7a5236"
+    },
+    {
+      "ten": "Nâu socola",
+      "ma_mau": "#553627"
+    },
+    {
+      "ten": "Xám khói",
+      "ma_mau": "#57514d"
+    },
+    {
+      "ten": "Nâu đen",
+      "ma_mau": "#33261f"
+    }
   ]
 }
