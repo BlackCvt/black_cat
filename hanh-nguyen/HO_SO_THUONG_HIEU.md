@@ -27,7 +27,7 @@
 ## 4. Hiện trạng
 - Khách đến chủ yếu do **truyền miệng**; lượng **khách cũ quay lại nhiều**.
 - Khách liên hệ chủ yếu qua **Zalo** và **Facebook**.
-- Chưa có kênh TikTok hoạt động.
+- Kênh TikTok: https://www.tiktok.com/@nht.k.ca.hnh (chị Hạnh cung cấp 05/12/2026).
 
 ## 5. Nhận diện & liên hệ (đã có)
 - **Tên thương hiệu:** HANH NGUYEN BROWS
@@ -36,6 +36,8 @@
 - **Màu thương hiệu:** hồng phấn `#fff1f8`, vàng gold `#c9a45c`, đỏ đô `#6e1a1d`
 - **Địa chỉ:** 293 Điện Biên Phủ, phường Trường An, TP. Huế
 - **Hotline / Zalo:** 0903.804.758
+- **TikTok:** https://www.tiktok.com/@nht.k.ca.hnh
+- **Website:** https://hanhnguyenbrows.github.io/
 - **Facebook:** Mày đẹp Jamie - Hanh Nguyen – https://www.facebook.com/share/1HKXoz66um/
 - **Ảnh chân dung:** `assets/master-hanh.jpg`
 - Tên cũ trên ảnh: "JAMIE Hanhnguyen – Semi-permanent"
@@ -46,7 +48,6 @@ phun mày shading + môi (ngay sau làm → sau 2 tuần), phun môi khử thâm
 **Không dùng** ảnh có watermark của cơ sở khác hoặc ảnh không rõ nguồn.
 
 ## 5c. Thông tin còn cần bổ sung
-- Kênh TikTok (chưa tạo)
 - Học phí khóa học / workshop
 - Giá đã gồm dặm lại chưa; thiết kế AI miễn phí hay tính riêng
 - App đang viết: tên, chức năng, công nghệ
