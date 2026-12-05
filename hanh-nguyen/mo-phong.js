@@ -11,7 +11,7 @@ const BUILTIN = {
 };
 let SHAPES = { ...BUILTIN };
 let COLORS = { "Nâu tây":"#7a5236", "Nâu socola":"#553627", "Xám khói":"#57514d", "Nâu đen":"#33261f" };
-const SAMPLE = { src:"assets/hairstroke-truoc.jpg", cx:444, cy:419, gap:57, len:176, roll:-3.2, zoom:1.45, thick:1, dark:.85 };
+const SAMPLE = { src:"assets/nguoi-mau.jpg", cx:754, cy:428, gap:118, len:250, roll:0, zoom:1.45, thick:1.05, dark:1.05 };
 const st = { style:"Hairstroke 0.16", shape:"Cong nhẹ tự nhiên", color:"Nâu socola", showBrow:true, ...SAMPLE };
 const img = new Image();
 
@@ -166,7 +166,7 @@ document.getElementById("file").addEventListener("change",e=>{
   probe.src=url;
 });
 document.getElementById("sampleBtn").onclick=()=>{
-  load(SAMPLE.src,SAMPLE); document.getElementById("stageTag").textContent="Ảnh mẫu · khách hàng thật";
+  load(SAMPLE.src,SAMPLE); document.getElementById("stageTag").textContent="Ảnh mẫu";
   document.getElementById("sampleBtn").hidden=true; document.getElementById("privacyNote").hidden=true; document.getElementById("file").value="";
 };
 
