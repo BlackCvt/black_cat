@@ -1,0 +1,70 @@
+{
+  "dong_nho": "Bảng giá",
+  "tieu_de": "Bảng giá dịch vụ",
+  "mo_ta": "Mọi dịch vụ đều bắt đầu bằng buổi tư vấn và thiết kế dáng cùng Master Hạnh.",
+  "ten_uu_dai": "Ưu đãi mở lịch đón Tết",
+  "han_uu_dai": "2027-01-31",
+  "ghi_chu": "Giá ưu đãi áp dụng khi đặt lịch trong thời gian chương trình. Kết quả và độ bền màu tùy cơ địa từng người.",
+  "nhom": [
+    {
+      "ten": "Chân mày",
+      "dich_vu": [
+        {
+          "ten": "Mày sợi Hairstroke size 0.16",
+          "mo_ta": "Sợi siêu mảnh, hạn chế nở sợi sau bong, bền màu khoảng 3 năm",
+          "gia_goc": 4500000,
+          "gia_uu_dai": 2490000,
+          "don_vi": "",
+          "nhan": "Bán chạy",
+          "ghi_chu_gia": "Chưa tới 2.300đ/ngày nếu giữ màu 3 năm"
+        },
+        {
+          "ten": "Laser xóa sửa chân mày",
+          "mo_ta": "Xử lý mày cũ lệch dáng, đổi màu. Trọn liệu trình 2–3 buổi",
+          "gia_goc": null,
+          "gia_uu_dai": 999000,
+          "don_vi": "/ liệu trình",
+          "nhan": "",
+          "ghi_chu_gia": ""
+        }
+      ]
+    },
+    {
+      "ten": "Môi",
+      "dich_vu": [
+        {
+          "ten": "Phun môi Silklips",
+          "mo_ta": "Siêu mịn, hầu như không sưng, không đau",
+          "gia_goc": 5000000,
+          "gia_uu_dai": 2990000,
+          "don_vi": "",
+          "nhan": "",
+          "ghi_chu_gia": ""
+        }
+      ]
+    },
+    {
+      "ten": "Mắt",
+      "dich_vu": [
+        {
+          "ten": "Phun mí mở tròng",
+          "mo_ta": "Làm dày chân mi, mắt có hồn mà không lộ đường kẻ",
+          "gia_goc": 2000000,
+          "gia_uu_dai": 1190000,
+          "don_vi": "",
+          "nhan": "",
+          "ghi_chu_gia": ""
+        },
+        {
+          "ten": "Phun mí Softline",
+          "mo_ta": "Đường mí mềm, kéo nhẹ đuôi mắt",
+          "gia_goc": 3000000,
+          "gia_uu_dai": 1790000,
+          "don_vi": "",
+          "nhan": "",
+          "ghi_chu_gia": ""
+        }
+      ]
+    }
+  ]
+}

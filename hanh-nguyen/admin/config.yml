@@ -1,0 +1,243 @@
+# Trang quản trị nội dung Hanh Nguyen Brows (Sveltia CMS – tương thích Decap CMS)
+# Mỗi lần bấm "Lưu" (Save), nội dung được ghi vào repo GitHub và web tự cập nhật sau khoảng 1–2 phút.
+backend:
+  name: github
+  repo: BlackCvt/black_cat
+  branch: main
+  commit_messages:
+    update: "Cập nhật {{slug}} từ trang quản trị"
+    uploadMedia: "Tải ảnh {{path}}"
+    deleteMedia: "Xóa ảnh {{path}}"
+
+media_folder: hanh-nguyen/assets/uploads
+public_folder: /assets/uploads
+
+# Ảnh tải lên được tự thu nhỏ và nén sang WebP (nhẹ, tải nhanh, bỏ thông tin vị trí chụp trong ảnh)
+media_libraries:
+  default:
+    config:
+      max_file_size: 15000000
+      slugify_filename: true
+      transformations:
+        raster_image:
+          format: webp
+          quality: 82
+          width: 1600
+          height: 1600
+
+collections:
+  - name: noi_dung
+    label: Nội dung trang web
+    files:
+      # ---------------------------------------------------------------- BẢNG GIÁ
+      - name: bang-gia
+        label: "💰 Bảng giá & ưu đãi"
+        file: hanh-nguyen/content/bang-gia.json
+        format: json
+        fields:
+          - { name: dong_nho, label: Dòng chữ nhỏ trên tiêu đề, widget: string }
+          - { name: tieu_de, label: Tiêu đề, widget: string }
+          - { name: mo_ta, label: Mô tả ngắn, widget: text }
+          - { name: ten_uu_dai, label: Tên chương trình ưu đãi, widget: string, hint: "Ví dụ: Ưu đãi mở lịch đón Tết" }
+          - name: han_uu_dai
+            label: Hạn ưu đãi (để trống = không giới hạn)
+            widget: datetime
+            required: false
+            format: "YYYY-MM-DD"
+            date_format: "DD/MM/YYYY"
+            time_format: false
+            hint: "Sau ngày này web tự hiện lại giá gốc và ẩn dải ưu đãi."
+          - { name: ghi_chu, label: Ghi chú cuối bảng giá, widget: text, required: false }
+          - name: nhom
+            label: Nhóm dịch vụ
+            widget: list
+            fields:
+              - { name: ten, label: Tên nhóm, widget: string, hint: "Ví dụ: Chân mày, Môi, Mắt" }
+              - name: dich_vu
+                label: Dịch vụ
+                widget: list
+                summary: "{{fields.ten}}"
+                fields:
+                  - { name: ten, label: Tên dịch vụ, widget: string }
+                  - { name: mo_ta, label: Mô tả ngắn, widget: string, required: false }
+                  - { name: gia_goc, label: "Giá gốc (VNĐ, chỉ ghi số)", widget: number, value_type: int, required: false, hint: "Ví dụ 4500000. Để trống nếu không có giá gốc." }
+                  - { name: gia_uu_dai, label: "Giá ưu đãi (VNĐ, chỉ ghi số)", widget: number, value_type: int, required: false, hint: "Ví dụ 2490000. Để trống cả hai ô giá sẽ hiện 'Liên hệ'." }
+                  - { name: don_vi, label: Đơn vị, widget: string, required: false, hint: "Ví dụ: / liệu trình" }
+                  - { name: nhan, label: Nhãn nổi bật, widget: string, required: false, hint: "Ví dụ: Bán chạy, Mới" }
+                  - { name: ghi_chu_gia, label: Dòng chú thích dưới giá, widget: string, required: false }
+
+      # ---------------------------------------------------------------- ẢNH TÁC PHẨM
+      - name: tac-pham
+        label: "📸 Ảnh tác phẩm (trước & sau)"
+        file: hanh-nguyen/content/tac-pham.json
+        format: json
+        fields:
+          - { name: dong_nho, label: Dòng chữ nhỏ, widget: string }
+          - { name: tieu_de, label: Tiêu đề, widget: string }
+          - { name: mo_ta, label: Mô tả, widget: text }
+          - name: anh
+            label: Danh sách ảnh
+            widget: list
+            summary: "{{fields.ten}}"
+            hint: "Kéo thả để đổi thứ tự. Có 'Ảnh 2' thì hiện thành cặp trước/sau."
+            fields:
+              - { name: ten, label: Tên dịch vụ, widget: string }
+              - { name: mo_ta, label: Mô tả ngắn, widget: string, required: false }
+              - { name: anh_1, label: Ảnh 1 (trước), widget: image }
+              - { name: nhan_1, label: Nhãn ảnh 1, widget: string, required: false, hint: "Ví dụ: Mày gốc" }
+              - { name: anh_2, label: Ảnh 2 (sau) – không bắt buộc, widget: image, required: false }
+              - { name: nhan_2, label: Nhãn ảnh 2, widget: string, required: false, hint: "Ví dụ: Sau Hairstroke" }
+
+      # ---------------------------------------------------------------- BÀI VIẾT
+      - name: bai-viet
+        label: "📝 Bài viết"
+        file: hanh-nguyen/content/bai-viet.json
+        format: json
+        fields:
+          - name: bai
+            label: Danh sách bài viết
+            widget: list
+            summary: "{{fields.ngay}} · {{fields.tieu_de}}"
+            fields:
+              - { name: tieu_de, label: Tiêu đề, widget: string }
+              - name: duong_dan
+                label: Đường dẫn bài (không dấu)
+                widget: string
+                pattern: ["^[a-z0-9-]+$", "Chỉ dùng chữ thường không dấu, số và dấu gạch ngang. Ví dụ: cham-soc-moi-sau-phun"]
+              - { name: ngay, label: Ngày đăng, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false }
+              - { name: anh_bia, label: Ảnh bìa, widget: image, required: false }
+              - { name: tom_tat, label: Tóm tắt (1–2 câu), widget: text }
+              - { name: noi_dung, label: Nội dung, widget: markdown, hint: "Dùng nút định dạng: tiêu đề, in đậm, danh sách, chèn ảnh." }
+              - { name: hien_thi, label: Hiện trên web, widget: boolean, default: true }
+
+      # ---------------------------------------------------------------- CÀI ĐẶT
+      - name: cai-dat
+        label: "⚙️ Thông tin liên hệ & thương hiệu"
+        file: hanh-nguyen/content/cai-dat.json
+        format: json
+        fields:
+          - { name: ten_thuong_hieu, label: Tên thương hiệu, widget: string }
+          - { name: slogan, label: Slogan, widget: string }
+          - { name: logo_nho, label: Logo nhỏ (thanh menu), widget: image }
+          - { name: logo_lon, label: Logo lớn có slogan, widget: image }
+          - { name: hotline, label: Hotline, widget: string }
+          - { name: zalo, label: Số Zalo, widget: string }
+          - { name: facebook_link, label: Link Facebook, widget: string, required: false }
+          - { name: facebook_ten, label: Tên trang Facebook, widget: string, required: false }
+          - { name: tiktok_link, label: Link TikTok, widget: string, required: false, hint: "Để trống thì ẩn nút TikTok" }
+          - { name: tiktok_ten, label: Tên kênh TikTok, widget: string, required: false }
+          - { name: dia_chi, label: Địa chỉ tiệm, widget: string }
+          - { name: seo_tieu_de, label: Tiêu đề hiện trên Google, widget: string }
+          - { name: seo_mo_ta, label: Mô tả hiện trên Google, widget: text }
+
+      # ---------------------------------------------------------------- TRANG CHỦ
+      - name: trang-chu
+        label: "🏠 Các mục trên trang chủ"
+        file: hanh-nguyen/content/trang-chu.json
+        format: json
+        fields:
+          - name: hero
+            label: Phần đầu trang
+            widget: object
+            fields:
+              - { name: dong_nho, label: Dòng chữ nhỏ, widget: string }
+              - { name: tieu_de, label: Tiêu đề lớn, widget: string }
+              - { name: tieu_de_nhan, label: Phần tiêu đề in nghiêng màu đỏ, widget: string }
+              - { name: mo_ta, label: Mô tả, widget: text }
+              - { name: nut_chinh, label: Chữ trên nút Zalo, widget: string }
+              - { name: nut_phu, label: Chữ trên nút thử dáng mày, widget: string }
+              - { name: huy_hieu, label: Các dòng huy hiệu, widget: list, field: { name: chu, label: Dòng, widget: string } }
+              - { name: nhan_anh, label: Nhãn khung ảnh, widget: string }
+              - { name: anh_truoc, label: Ảnh trước, widget: image }
+              - { name: nhan_truoc, label: Nhãn ảnh trước, widget: string }
+              - { name: anh_sau, label: Ảnh sau, widget: image }
+              - { name: nhan_sau, label: Nhãn ảnh sau, widget: string }
+              - { name: ghi_chu, label: Ghi chú dưới ảnh, widget: string, required: false }
+          - name: so_lieu
+            label: Dải số liệu
+            widget: list
+            summary: "{{fields.so}} {{fields.chu}}"
+            fields:
+              - { name: so, label: Con số, widget: string }
+              - { name: chu, label: Chữ mô tả, widget: string }
+          - name: ky_thuat
+            label: Mục kỹ thuật
+            widget: object
+            fields:
+              - { name: dong_nho, label: Dòng chữ nhỏ, widget: string }
+              - { name: tieu_de, label: Tiêu đề, widget: string }
+              - { name: mo_ta, label: Mô tả, widget: text }
+              - name: danh_sach
+                label: Các kỹ thuật
+                widget: list
+                summary: "{{fields.ten}}"
+                fields:
+                  - { name: ten, label: Tên, widget: string }
+                  - { name: mo_ta, label: Mô tả, widget: text }
+                  - { name: diem, label: Ý nổi bật, widget: list, field: { name: y, label: Ý, widget: string } }
+                  - { name: noi_bat, label: Làm nổi bật (nền đỏ), widget: boolean, default: false }
+          - name: thiet_ke_ai
+            label: Mục thiết kế AI / thử dáng mày
+            widget: object
+            fields:
+              - { name: dong_nho, label: Dòng chữ nhỏ, widget: string }
+              - { name: tieu_de, label: Tiêu đề, widget: string }
+              - { name: mo_ta, label: Mô tả, widget: text }
+              - name: buoc
+                label: Các bước
+                widget: list
+                summary: "{{fields.ten}}"
+                fields:
+                  - { name: ten, label: Tên bước, widget: string }
+                  - { name: mo_ta, label: Mô tả, widget: string }
+              - { name: nut, label: Chữ trên nút, widget: string }
+          - name: master
+            label: Về Master
+            widget: object
+            fields:
+              - { name: anh, label: Ảnh chân dung, widget: image }
+              - { name: dong_nho, label: Dòng chữ nhỏ, widget: string }
+              - { name: tieu_de, label: Tiêu đề, widget: string }
+              - { name: mo_ta, label: Giới thiệu, widget: text }
+              - name: moc
+                label: Các mốc
+                widget: list
+                summary: "{{fields.ten}}"
+                fields:
+                  - { name: ten, label: Mốc, widget: string }
+                  - { name: mo_ta, label: Mô tả, widget: string }
+          - name: dao_tao
+            label: Đào tạo & workshop
+            widget: object
+            fields:
+              - { name: dong_nho, label: Dòng chữ nhỏ, widget: string }
+              - { name: tieu_de, label: Tiêu đề, widget: string }
+              - { name: mo_ta, label: Mô tả, widget: text }
+              - name: khoa
+                label: Các khóa học
+                widget: list
+                summary: "{{fields.ten}}"
+                fields:
+                  - { name: nhan, label: Nhãn (ví dụ Workshop · 1 ngày), widget: string }
+                  - { name: ten, label: Tên khóa, widget: string }
+                  - { name: mo_ta, label: Mô tả, widget: text }
+                  - { name: diem, label: Nội dung chính, widget: list, field: { name: y, label: Ý, widget: string } }
+              - { name: nut, label: Chữ trên nút, widget: string }
+          - name: hoi_dap
+            label: Hỏi đáp
+            widget: object
+            fields:
+              - { name: tieu_de, label: Tiêu đề, widget: string }
+              - name: cau_hoi
+                label: Câu hỏi
+                widget: list
+                summary: "{{fields.hoi}}"
+                fields:
+                  - { name: hoi, label: Câu hỏi, widget: string }
+                  - { name: dap, label: Trả lời, widget: text }
+          - name: lien_he
+            label: Khung liên hệ cuối trang
+            widget: object
+            fields:
+              - { name: tieu_de, label: Tiêu đề, widget: string }
+              - { name: mo_ta, label: Mô tả, widget: text }

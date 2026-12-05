@@ -1,0 +1,196 @@
+{
+  "hero": {
+    "dong_nho": "Thiết kế chân mày bằng công nghệ AI",
+    "tieu_de": "Nhìn thấy chân mày mới",
+    "tieu_de_nhan": "trước khi làm",
+    "mo_ta": "Không còn phải đoán. Trước khi đi kim, bạn được xem tả thực từng sợi chân mày trên chính gương mặt mình, thử nhiều dáng và màu cho tới khi ưng ý.",
+    "nut_chinh": "Nhắn Zalo · Thiết kế thử",
+    "nut_phu": "Tìm hiểu thiết kế AI ↓",
+    "huy_hieu": [
+      "9 năm kinh nghiệm",
+      "Sài Gòn → Huế",
+      "Đào tạo hàng trăm học viên",
+      "Từng làm việc & giảng dạy tại TMV Kangnam SG"
+    ],
+    "nhan_anh": "KẾT QUẢ THẬT",
+    "anh_truoc": "assets/hairstroke-truoc.jpg",
+    "nhan_truoc": "Mày gốc",
+    "anh_sau": "assets/hairstroke-sau.jpg",
+    "nhan_sau": "Sau Hairstroke",
+    "ghi_chu": "Khách hàng thật tại Hanh Nguyen Brows."
+  },
+  "so_lieu": [
+    {
+      "so": "9",
+      "chu": "năm trong nghề"
+    },
+    {
+      "so": "4 + 5",
+      "chu": "năm Sài Gòn + năm Huế"
+    },
+    {
+      "so": "100+",
+      "chu": "học viên đã đào tạo"
+    },
+    {
+      "so": "0.16",
+      "chu": "sợi Hairstroke siêu mảnh"
+    }
+  ],
+  "ky_thuat": {
+    "dong_nho": "Kỹ thuật độc quyền",
+    "tieu_de": "Ba kỹ thuật làm nên tên tuổi Master Hạnh",
+    "mo_ta": "Mỗi kỹ thuật được hoàn thiện qua 9 năm làm nghề và hàng trăm học viên, ưu tiên sự tự nhiên, ít tổn thương và độ bền.",
+    "danh_sach": [
+      {
+        "ten": "Thiết kế chân mày bằng AI",
+        "mo_ta": "Công nghệ AI dựng hình tả thực sợi chân mày sau khi làm ngay trên ảnh gương mặt bạn.",
+        "diem": [
+          "Thấy trước kết quả, không phải đoán",
+          "Thử nhiều dáng: ngang, cong nhẹ, lượn sắc",
+          "Thử nhiều màu hợp tóc và tông da"
+        ],
+        "noi_bat": true
+      },
+      {
+        "ten": "Hairstroke siêu mảnh 0.16",
+        "mo_ta": "Đi sợi với độ mảnh 0.16, từng sợi tách bạch như lông mày thật.",
+        "diem": [
+          "Hạn chế tối đa tình trạng nở sợi sau bong",
+          "Bền màu khoảng 3 năm trở lên (tùy cơ địa)",
+          "Tự nhiên, hợp cả mặt mộc"
+        ],
+        "noi_bat": false
+      },
+      {
+        "ten": "Phun môi Silklips",
+        "mo_ta": "Phun môi siêu mịn, nhẹ nhàng trên bề mặt môi.",
+        "diem": [
+          "Hầu như không sưng, không đau",
+          "Bề mặt môi mịn, rất ít tổn thương",
+          "Màu lên đều, căng bóng tự nhiên"
+        ],
+        "noi_bat": false
+      }
+    ]
+  },
+  "thiet_ke_ai": {
+    "dong_nho": "Trải nghiệm thiết kế AI",
+    "tieu_de": "Chọn dáng, chọn màu, rồi mới làm",
+    "mo_ta": "Nỗi lo lớn nhất khi làm chân mày là \"làm xong không giống tưởng tượng\". Với thiết kế AI, bạn và Master Hạnh cùng thống nhất bản thiết kế trước khi bắt đầu.",
+    "buoc": [
+      {
+        "ten": "Chụp ảnh & phân tích gương mặt",
+        "mo_ta": "Đo tỉ lệ khuôn mặt, khung xương, dáng mắt."
+      },
+      {
+        "ten": "AI dựng các phương án",
+        "mo_ta": "Xem tả thực sợi chân mày sau khi làm, với nhiều kiểu dáng và màu sắc."
+      },
+      {
+        "ten": "Chốt bản thiết kế cùng Master",
+        "mo_ta": "Tinh chỉnh từng chi tiết cho đến khi bạn thật sự ưng."
+      },
+      {
+        "ten": "Thực hiện Hairstroke 0.16",
+        "mo_ta": "Đi sợi siêu mảnh theo đúng bản thiết kế đã duyệt."
+      }
+    ],
+    "nut": "Gửi ảnh qua Zalo để thiết kế thử"
+  },
+  "master": {
+    "anh": "assets/master-hanh.jpg",
+    "dong_nho": "Về Master",
+    "tieu_de": "Hạnh Nguyễn: 9 năm cho từng sợi chân mày",
+    "mo_ta": "Từ Sài Gòn đến Huế, Master Hạnh theo đuổi một triết lý: đẹp tự nhiên, ít tổn thương, bền lâu. Phần lớn khách đến với chị qua lời giới thiệu của khách cũ, và nhiều người đã quay lại suốt nhiều năm.",
+    "moc": [
+      {
+        "ten": "4 năm tại Sài Gòn",
+        "mo_ta": "Làm việc và giảng dạy tại Thẩm mỹ viện Kangnam Sài Gòn."
+      },
+      {
+        "ten": "5 năm tại Huế",
+        "mo_ta": "Phát triển tiệm riêng, khách chủ yếu đến qua truyền miệng."
+      },
+      {
+        "ten": "Hàng trăm học viên",
+        "mo_ta": "Truyền nghề cho học viên và cơ sở phun xăm."
+      },
+      {
+        "ten": "Tiên phong thiết kế chân mày bằng AI",
+        "mo_ta": "Đưa công nghệ vào khâu thiết kế để khách thấy trước kết quả."
+      }
+    ]
+  },
+  "dao_tao": {
+    "dong_nho": "Đào tạo & Workshop",
+    "tieu_de": "Mang thiết kế chân mày AI về cơ sở của bạn",
+    "mo_ta": "Dành cho chủ tiệm, kỹ thuật viên và học viên muốn nâng cấp tay nghề, tăng tỷ lệ chốt khách nhờ cho khách xem trước kết quả.",
+    "khoa": [
+      {
+        "nhan": "Workshop · 1 ngày",
+        "ten": "Thiết kế chân mày bằng AI",
+        "mo_ta": "Học quy trình dùng AI để tư vấn và thiết kế chân mày tả thực cho khách.",
+        "diem": [
+          "Phân tích gương mặt",
+          "Dựng phương án dáng & màu",
+          "Tư vấn chốt khách bằng bản thiết kế"
+        ]
+      },
+      {
+        "nhan": "Khóa chuyên sâu",
+        "ten": "Hairstroke siêu mảnh 0.16",
+        "mo_ta": "Kỹ thuật đi sợi siêu mảnh, hạn chế nở sợi sau bong, bền màu.",
+        "diem": [
+          "Lý thuyết sợi & da",
+          "Thực hành trên da giả và mẫu thật",
+          "Theo dõi kết quả sau bong"
+        ]
+      },
+      {
+        "nhan": "Khóa chuyên sâu",
+        "ten": "Phun môi Silklips",
+        "mo_ta": "Phun môi siêu mịn, ít tổn thương, giúp khách thoải mái trong suốt quá trình làm.",
+        "diem": [
+          "Kiểm soát lực & độ sâu",
+          "Chọn màu theo tông môi",
+          "Chăm sóc sau phun"
+        ]
+      }
+    ],
+    "nut": "Nhận lịch khai giảng & học phí"
+  },
+  "hoi_dap": {
+    "tieu_de": "Bạn đang thắc mắc?",
+    "cau_hoi": [
+      {
+        "hoi": "Thiết kế chân mày bằng AI là gì?",
+        "dap": "Trước khi làm, AI dựng hình tả thực chân mày sau khi hoàn thiện ngay trên ảnh gương mặt bạn. Bạn có thể thử nhiều kiểu dáng và màu sắc, rồi cùng Master Hạnh chốt bản ưng ý nhất."
+      },
+      {
+        "hoi": "Hairstroke 0.16 khác gì đi sợi thông thường?",
+        "dap": "Sợi được đi với độ mảnh 0.16, giúp hạn chế tối đa tình trạng nở sợi sau bong. Sợi giữ được độ sắc nét và màu bền khoảng 3 năm trở lên, tùy cơ địa và cách chăm sóc."
+      },
+      {
+        "hoi": "Phun môi Silklips có đau, có sưng không?",
+        "dap": "Silklips là kỹ thuật phun siêu mịn, hầu như không sưng, không đau. Bề mặt môi mịn và rất ít tổn thương nên bạn có thể sinh hoạt bình thường."
+      },
+      {
+        "hoi": "Mày cũ bị lệch dáng, đổi màu thì sao?",
+        "dap": "Tiệm có dịch vụ laser xóa sửa chân mày, trọn liệu trình 2–3 buổi. Bạn gửi ảnh mày hiện tại qua Zalo để Master xem và tư vấn nên xóa hay sửa trực tiếp."
+      },
+      {
+        "hoi": "Lần đầu làm, chưa biết hợp dáng nào?",
+        "dap": "Đó chính là lý do có thiết kế AI. Bạn chỉ cần gửi ảnh chính diện qua Zalo, Master sẽ tư vấn và thiết kế thử trước."
+      },
+      {
+        "hoi": "Cơ sở của tôi muốn học kỹ thuật AI thì đăng ký thế nào?",
+        "dap": "Nhắn Zalo để nhận lịch workshop, nội dung khóa học và học phí mới nhất."
+      }
+    ]
+  },
+  "lien_he": {
+    "tieu_de": "Gửi ảnh, nhận bản thiết kế thử",
+    "mo_ta": "Nhắn Zalo một ảnh chụp chính diện, không trang điểm vùng mày. Master Hạnh sẽ phản hồi và hẹn lịch thiết kế bằng AI tại tiệm."
+  }
+}
